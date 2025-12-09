@@ -2,8 +2,7 @@
 
 A full-stack application that transforms static PDF bus schedules into an interactive, location-aware map for FFCA South Middle School students and parents.
 
-![Project Search Demo](https://placehold.co/600x400?text=App+Screenshot+Placeholder)
-
+![alt text](image.png)
 ## 🚀 The Problem
 Bus schedules are distributed as dense, 50-page PDF files. Finding the nearest stop requires scrolling through pages, guessing locations, and manually checking distances on a separate map application.
 
