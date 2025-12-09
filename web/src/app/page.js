@@ -3,6 +3,7 @@
 import { useState, useMemo } from 'react';
 import dynamic from 'next/dynamic';
 import rawRoutes from '@/data/stops.json';
+import { getDistance } from '@/utils/distance';
 
 // Dynamic import with NO SSR to avoid window not found errors
 const BusMap = dynamic(() => import('@/components/Map'), {
@@ -13,6 +14,11 @@ const BusMap = dynamic(() => import('@/components/Map'), {
 export default function Home() {
   const [selectedRouteName, setSelectedRouteName] = useState('All');
   const [searchTerm, setSearchTerm] = useState('');
+
+  // New State for Address Search
+  const [addressQuery, setAddressQuery] = useState('');
+  const [userLocation, setUserLocation] = useState(null);
+  const [isSearchingAddr, setIsSearchingAddr] = useState(false);
 
   // Extract unique route names
   const routeNames = useMemo(() => {
@@ -33,6 +39,23 @@ export default function Home() {
       }
     });
 
+    // If User Location exists, calculate distances and sort
+    if (userLocation) {
+      stops = stops.map(stop => {
+        if (stop.coordinates) {
+          const dist = getDistance(
+            userLocation.lat, userLocation.lng,
+            stop.coordinates.lat, stop.coordinates.lng
+          );
+          return { ...stop, distance: dist };
+        }
+        return { ...stop, distance: Infinity };
+      });
+
+      // Sort by distance
+      stops.sort((a, b) => a.distance - b.distance);
+    }
+
     // Then filter by search term
     if (searchTerm) {
       const lowerTerm = searchTerm.toLowerCase();
@@ -43,10 +66,44 @@ export default function Home() {
     }
 
     return stops;
-  }, [selectedRouteName, searchTerm]);
+  }, [selectedRouteName, searchTerm, userLocation]);
+
+  // Handler for finding address
+  const handleFindAddress = async (e) => {
+    e.preventDefault();
+    if (!addressQuery) return;
+
+    setIsSearchingAddr(true);
+
+    try {
+      // Call our internal API (which uses Google Maps)
+      const q = encodeURIComponent(addressQuery + ", Calgary, Alberta");
+      const res = await fetch(`/api/geocode?address=${q}`);
+      const data = await res.json();
+
+      if (res.ok && data.lat) {
+        setUserLocation({ lat: data.lat, lng: data.lng });
+        setSelectedRouteName('All');
+        setSearchTerm('');
+        // data.formattedAddress could be used to show "Found: 123 Street"
+      } else {
+        alert("Address not found. Please check spelling.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Error finding location");
+    } finally {
+      setIsSearchingAddr(false);
+    }
+  };
+
+  const handleClearLocation = () => {
+    setUserLocation(null);
+    setAddressQuery('');
+  };
 
   return (
-    <main className="flex h-screen w-full flex-col md:flex-row bg-slate-50 text-slate-900">
+    <main className="flex h-screen w-full flex-col md:flex-row bg-slate-50 text-slate-900" suppressHydrationWarning>
       {/* Sidebar */}
       <div className="w-full md:w-80 bg-white shadow-xl z-20 flex flex-col h-[40vh] md:h-full">
         <div className="p-6 bg-blue-900 text-white">
@@ -55,12 +112,41 @@ export default function Home() {
         </div>
 
         <div className="p-4 border-b border-gray-100 space-y-4">
+          {/* Find Closest Stop Section */}
+          <div className="bg-blue-50 p-3 rounded-md border border-blue-100">
+            <label className="block text-xs font-bold uppercase text-blue-800 mb-1">Find Closest Stop</label>
+            <form onSubmit={handleFindAddress} className="flex gap-1">
+              <input
+                type="text"
+                placeholder="Enter home address..."
+                className="flex-1 p-2 rounded border border-blue-200 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                value={addressQuery}
+                onChange={(e) => setAddressQuery(e.target.value)}
+              />
+              <button
+                type="submit"
+                disabled={isSearchingAddr}
+                className="bg-blue-600 text-white px-3 rounded text-sm font-semibold hover:bg-blue-700 disabled:opacity-50"
+              >
+                {isSearchingAddr ? '...' : 'Go'}
+              </button>
+            </form>
+            {userLocation && (
+              <div className="mt-2 flex justify-between items-center text-xs text-green-700 bg-green-50 px-2 py-1 rounded">
+                <span>📍 Location Set</span>
+                <button onClick={handleClearLocation} className="underline text-red-500 hover:text-red-700">Clear</button>
+              </div>
+            )}
+          </div>
+
+          <hr className="border-gray-100" />
+
           {/* Search */}
           <div>
-            <label className="block text-xs font-semibold uppercase text-gray-400 mb-1">Search Stop</label>
+            <label className="block text-xs font-semibold uppercase text-gray-400 mb-1">Filter Stops</label>
             <input
               type="text"
-              placeholder="e.g. Somerset, 24 St..."
+              placeholder="e.g. 24 St..."
               className="w-full p-2 rounded-md border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm transition"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
@@ -101,6 +187,16 @@ export default function Home() {
               <div className="text-xs text-gray-600 mt-1 line-clamp-2" title={stop.location}>
                 {stop.location}
               </div>
+
+              {/* Distance Badge */}
+              {stop.distance !== undefined && (
+                <div className="mt-1">
+                  <span className="inline-block bg-green-100 text-green-800 text-[10px] font-bold px-1.5 py-0.5 rounded">
+                    {stop.distance.toFixed(2)} km away
+                  </span>
+                </div>
+              )}
+
               {!stop.coordinates && (
                 <div className="text-[10px] text-red-400 mt-1 italic">
                   Location pending geocode
@@ -113,7 +209,12 @@ export default function Home() {
 
       {/* Map Area */}
       <div className="flex-1 relative h-[60vh] md:h-full bg-slate-200">
-        <BusMap stops={filteredStops} />
+        <BusMap
+          stops={filteredStops}
+          userLocation={userLocation}
+          // Pass the first stop as 'closest' only if we have a user location and sorted results
+          closestStop={userLocation && filteredStops.length > 0 ? filteredStops[0] : null}
+        />
       </div>
     </main>
   );
