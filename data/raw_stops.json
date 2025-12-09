@@ -1,0 +1,1692 @@
+[
+  {
+    "file": "R2 SEE SMS SHS.pdf",
+    "stops": [
+      {
+        "time": "07:34 AM",
+        "location": "SB QUEENSLAND DR AFTER #400 QUEENSLAND PL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "SB DEER RUN BV & DEERCROSS RD (CTS) NORTH ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "WB DEER RUN DR AFTER DEER SIDE RD",
+        "is_school": false
+      },
+      {
+        "time": "07:43 AM",
+        "location": "NB PARKLAND BLVD AFTER 146 AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:47 AM",
+        "location": "EB LAKE BONAVISTA DR AFTER LAKE CRIMSON DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:50 AM",
+        "location": "WB LAKE TWINTREE DR AFTER LAKE TWINTREE CR S ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:52 AM",
+        "location": "NB ACADIA DR AFTER 120 AV (FUTURE CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:00 AM",
+        "location": "NB FAIRMOUNT DR AFTER WILLOW PARK DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:07 AM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "08:20 AM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false
+      },
+      {
+        "time": "03:15 PM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false
+      },
+      {
+        "time": "03:33 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:42 PM",
+        "location": "EB WILLOWPARK DR AFTER FAIRMOUNT DR",
+        "is_school": false
+      },
+      {
+        "time": "03:46 PM",
+        "location": "SB ACADIA DR AFTER WILLINGDON BLVD",
+        "is_school": false
+      },
+      {
+        "time": "03:50 PM",
+        "location": "SB ACADIA DR AFTER 120 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB LAKE TWINTREE DR AFTER LAKE TWINTREE CR - S ARM",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB  LAKE CRIMSON DR AFTER LAKE BONAVISTA DR",
+        "is_school": false
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB PARKLAND BLVD BEFORE 146 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB DEER RUN DR AFTER DEER SIDE RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "NB DEER RUN BLVD SE AFTER DEERWOOD RD SE E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:06 PM",
+        "location": "NB QUEENSLAND DR AFTER #600 QUEENSLAND PL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "01:22 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false
+      },
+      {
+        "time": "01:29 PM",
+        "location": "EB WILLOWPARK DR AFTER FAIRMOUNT DR",
+        "is_school": false
+      },
+      {
+        "time": "01:33 PM",
+        "location": "SB ACADIA DR AFTER 120 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "01:37 PM",
+        "location": "EB LAKE TWINTREE DR AFTER LAKE TWINTREE CR - S ARM",
+        "is_school": false
+      },
+      {
+        "time": "01:38 PM",
+        "location": "SB  LAKE CRIMSON DR AFTER LAKE BONAVISTA DR",
+        "is_school": false
+      },
+      {
+        "time": "01:43 PM",
+        "location": "SB PARKLAND BLVD BEFORE 146 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "01:45 PM",
+        "location": "EB DEER RUN DR AFTER DEER SIDE RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "01:48 PM",
+        "location": "NB DEER RUN BLVD SE AFTER DEERWOOD RD SE E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "01:50 PM",
+        "location": "NB QUEENSLAND DR AFTER #600 QUEENSLAND PL (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R2"
+  },
+  {
+    "file": "R24 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "SB SOMERSET DR AFTER SOMERSET GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:18 AM",
+        "location": "WB SOMERSET DR AFTER SOMERSET MR - S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:20 AM",
+        "location": "NB SOMERCREST ST AFTER SOMERSET DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:23 AM",
+        "location": "WB SHAWINIGAN DR AFTER SHAWFIELD DR  (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:26 AM",
+        "location": "WB SHANNON AV BEFORE SHANNON CM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB SHANNON DR BEFORE SHAWNESSY DR (MAILBOXES)",
+        "is_school": false
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB MILLRISE DR AFTER MILLRISE WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB MILLVIEW RD BEFORE MILLVIEW PK SW",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB EVERGREEN DR AFTER EVERGREEN PZ (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:41 AM",
+        "location": "EB EVERGREEN DR AFTER EVERGREEN GRV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:42 AM",
+        "location": "EB EVERGREEN DR AFTER EVERGREEN CL SW",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB JAMES MCKEVITT RD AFTER MILLRISE WAY SW CTS",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB JAMES MCKEVITT RD AFTER SHAWNEE ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB EVERGREEN DR AFTER EVERGREEN ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB EVERGREEN DR BEFORE EVERGREEN HILL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB EVERGREEN DR AFTER EVERGREEN ROW (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB MILLVIEW RD AFTER MILLVIEW PARK",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB MILLRISE DR BEFORE MILLRISE WAY",
+        "is_school": false
+      },
+      {
+        "time": "04:04 PM",
+        "location": "WB SHANNON DR AFTER SHAWNESSY DR",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "WB SHANNON AV BEFORE SHANNON CM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:12 PM",
+        "location": "EB SHAWINIGAN DR AFTER SHAWFIELD DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:17 PM",
+        "location": "SB SOMERSET DR AFTER SOMERSET GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:19 PM",
+        "location": "WB SOMERSET DR AFTER SOMERSET MR - S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:22 PM",
+        "location": "NB SOMERCREST ST AFTER SOMERSET DR (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R24"
+  },
+  {
+    "file": "R25 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "NB CRANSTON GATE AFTER CRANARCH LANDING (GR SPACE)",
+        "is_school": false
+      },
+      {
+        "time": "07:21 AM",
+        "location": "WB CRANSTON AV AFTER CRANBERRY RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:23 AM",
+        "location": "NB CRANSTON DR E ARM AFTER CRANSTON WAY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:25 AM",
+        "location": "WB CRANSTON DR AFTER CRAMOND DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MCKENZIE DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:30 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MCKINLEY WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:32 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MACKENZIE LAKE GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:35 AM",
+        "location": "NB MT MCKENZIE DR AFTER MT LORETTE CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:37 AM",
+        "location": "NB MT MCKENZIE DR AFTER MT APEX GREEN (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "NB DOUGLASDALE BV AFTER DOUGLAS RIDGE GREEN (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB DOUGLASDALE BLVD AFTER DOUGLAS WOODS HL (CTS #7454)",
+        "is_school": false
+      },
+      {
+        "time": "07:47 AM",
+        "location": "WB DOUGLASDALE BLVD AFTER DOUGLAS WOODS WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:42 PM",
+        "location": "EB DOUGLASDALE BLVD AFTER DOUGLASBANK GDN (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:44 PM",
+        "location": "SB DOUGLASDALE BV AFTER DOUGLAS VIEW PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:46 PM",
+        "location": "SB DOUGLASDALE BV AFTER DOUGLAS RIDGE GREEN (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:49 PM",
+        "location": "SB MT MCKENZIE DR AFTER MT APEX GREEN  (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:51 PM",
+        "location": "SB MT MCKENZIE DR AFTER MT BREWSTER CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "SB MCKENZIE LAKE BLVD AFTER MOUNTAIN PARK CIR S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:56 PM",
+        "location": "SB MCKENZIE LAKE BV AFTER MT SPARROWHAWK LANDING (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB MCKENZIE LAKE BLVD AFTER MOUNTAIN PARK DR S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "SB CRANSTON DR AFTER CRANFIELD PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB CRANSTON DR EAST ARM AFTER CRANSTON WAY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:08 PM",
+        "location": "SB CRANARCH RD AFTER CRANSTON AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "SB CRANSTON GATE AFTER CRANARCH CM",
+        "is_school": false
+      }
+    ],
+    "route_name": "R25"
+  },
+  {
+    "file": "R27 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:21 AM",
+        "location": "WB SILVERADO BLVD AFTER SILVERADO PONDS WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:24 AM",
+        "location": "WB SILVERADO SKIES DR AFTER SILVERADO SKIES LINK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:27 AM",
+        "location": "SB SILVERADO RIDGE LINK AFTER SILVERADO SKIES DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB SILVERADO BLVD AFTER SILVER CREST LANDING (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB SILVERADO WY BEFORE SILVERADO PLAINS CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:33 AM",
+        "location": "EB SILVERADO WY AFTER SILVERADO DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "SB BRIDLEWOOD DR AFTER BRIDLEWOOD RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:41 AM",
+        "location": "WB BRIDLEWOOD AV AFTER BRIDLEWOOD CT (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "NB 24 ST BEFORE BRIDLECREST WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB BRIDLEWOOD DR AFTER BRIDLEWOOD RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:49 PM",
+        "location": "WB BRIDLEWOOD AV AFTER BRIDLEWOOD CT (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:52 PM",
+        "location": "NB 24 ST BEFORE BRIDLECREST WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "WB SILVERADO BLVD AFTER SILVERADO PONDS WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "WB SILVERADO SKIES DR AFTER SILVERADO SKIES LINK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB SILVERADO RIDGE LINK AFTER SILVERADO SKIES DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB SILVERADO BLVD AFTER SILVER CREST LANDING (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:09 PM",
+        "location": "EB SILVERADO WY BEFORE SILVERADO PLAINS CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "EB SILVERADO WY AFTER SILVERADO DR (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R27"
+  },
+  {
+    "file": "R28 SMS SHS.pdf",
+    "stops": [
+      {
+        "time": "07:13 AM",
+        "location": "WB 90 AVE AFTER 16 ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:17 AM",
+        "location": "EB PALLISER DR AFTER 22 ST SW (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:19 AM",
+        "location": "SB PALLISER DR AFTER PUMPHILL GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:22 AM",
+        "location": "SB 24 ST AFTER OAKFIELD DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:26 AM",
+        "location": "NB WOODBINE BV AFTER WOODMARK CRES S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:28 AM",
+        "location": "WB WOODBINE BLVD AFTER WOODGLEN WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:30 AM",
+        "location": "SB WOODBINE BLVD AFTER WOODVALLEY DR N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB WOODPARK BV AFTER WOODACRES DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "EB WOODPARK BLVD BEFORE 22 ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB WOODPARK BLVD AFTER WOODVIEW DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:44 AM",
+        "location": "SB ELBOW DR AFTER CANTERBURY DR S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:47 AM",
+        "location": "EB CANTERBURY DR S ARM AFTER CANYON MEADOWS DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:50 AM",
+        "location": "NB CANTERBURY DR AFTER CANTRELL DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:56 AM",
+        "location": "NB ELBOW DR AFTER SYLVESTER CRES (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:00 AM",
+        "location": "NB ELBOW DR AFTER 89 AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:07 AM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false
+      },
+      {
+        "time": "08:13 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false
+      },
+      {
+        "time": "03:34 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB 90 AVE AFTER 16 ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB PALLISER DR AFTER 22 ST SW (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB PALLISER DR AFTER PUMPHILL GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB 24 ST AFTER OAKFIELD DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "NB WOODBINE BV AFTER WOODMARK CRES S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "WB WOODBINE BLVD AFTER WOODGLEN WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB WOODBINE BLVD AFTER WOODVALLEY DR N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB WOODPARK BV AFTER WOODACRES DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:10 PM",
+        "location": "EB WOODPARK BLVD BEFORE 22 ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "NB WOODPARK BLVD AFTER WOODVIEW DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:18 PM",
+        "location": "SB ELBOW DR AFTER CANTERBURY DR S ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:20 PM",
+        "location": "EB CANTERBURY DR S ARM AFTER CANYON MEADOWS DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:23 PM",
+        "location": "NB CANTERBURY DR AFTER CANTRELL DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:28 PM",
+        "location": "NB ELBOW DR AFTER SYLVESTER CRES (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:32 PM",
+        "location": "NB ELBOW DR AFTER 89 AV (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R28"
+  },
+  {
+    "file": "R40 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:18 AM",
+        "location": "WB MCKENZIE TOWNE DR AFTER PROMENADE WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:20 AM",
+        "location": "WB MCKENZIE TOWNE DR AFTER ELGIN ESTATES HILL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:22 AM",
+        "location": "NB MCKENZIE TOWN DR AFTER ELGIN PARK RD - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:26 AM",
+        "location": "EB PRESTWICK CIR AFTER PRESTWICK ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB NEW BRIGHTON DR AFTER NEW BRIGHTON MR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON CM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:33 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON GRV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST PT (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:38 AM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST RISE W ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "WB NEW BRIGHTON DR AFTER NEW BRIGHTON HE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:46 PM",
+        "location": "WB MCKENZIE TOWNE DR AFTER PROMENADE WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB MCKENZIE TOWNE DR AFTER ELGIN ESTATES HILL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:52 PM",
+        "location": "NB MCKENZIE TOWN DR AFTER ELGIN PARK RD - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:56 PM",
+        "location": "EB PRESTWICK CIR AFTER PRESTWICK ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "SB NEW BRIGHTON DR AFTER NEW BRIGHTON MR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON CM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON GRV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:10 PM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST PT (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:13 PM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST RISE W ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:15 PM",
+        "location": "WB NEW BRIGHTON DR AFTER NEW BRIGHTON HE (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R40"
+  },
+  {
+    "file": "R45 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:31 AM",
+        "location": "SB EVERSTONE DR AFTER FISH CREEK BLVD (EVERGREEN SCHOOL)",
+        "is_school": false
+      },
+      {
+        "time": "07:33 AM",
+        "location": "WB EVERRIDGE DR AFTER EVERSYDE ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB EVERRIDGE DR AFTER EVERMEADOW GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:37 AM",
+        "location": "NB EVERRIDGE DR AFTER EVERMEADOW AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB EVERRIDGE DR AFTER EVERHOLLOW RISE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB EVERCREEK BLUFFS CR (W ARM) BEFORE EVERCREEK BLUFFS",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB FISH CREEK BV BEFORE EVERBROOK DR W ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:47 AM",
+        "location": "SB FISH CREEK BLVD AFTER EVERBROOK DR E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:50 PM",
+        "location": "SB EVERSTONE DR AFTER FISH CREEK BLVD (EVERGREEN SCHOOL)",
+        "is_school": false
+      },
+      {
+        "time": "03:52 PM",
+        "location": "WB EVERRIDGE DR AFTER EVERSYDE ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "WB EVERRIDGE DR AFTER EVERMEADOW GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB EVERRIDGE DR AFTER EVERMEADOW AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:59 PM",
+        "location": "NB EVERRIDGE DR AFTER EVERHOLLOW RISE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:02 PM",
+        "location": "NB EVERCREEK BLUFFS CR (W ARM) BEFORE EVERCREEK BLUFFS",
+        "is_school": false
+      },
+      {
+        "time": "04:04 PM",
+        "location": "EB FISH CREEK BV BEFORE EVERBROOK DR W ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:09 PM",
+        "location": "SB FISH CREEK BLVD AFTER EVERBROOK DR E ARM (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R45"
+  },
+  {
+    "file": "R47 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:26 AM",
+        "location": "EB MASTERS AVE AFTER MARINE DR (CTS) S ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "EB MASTERS RD BEFORE MAGNOLIA TERR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:32 AM",
+        "location": "NB MAHOGANY BLVD AFTER MASTERS CR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB MAHOGANY BLVD AFTER MARQUIS CM",
+        "is_school": false
+      },
+      {
+        "time": "07:38 AM",
+        "location": "WB MAHOGANY BV AFTER MAHOGANY WY - W ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "WB MAHOGANY BLVD AFTER MAHOGANY HTS (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "04:06 PM",
+        "location": "EB MASTERS AVE AFTER MARINE DR (CTS) S ARM",
+        "is_school": false
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB MASTERS RD BEFORE MAGNOLIA TERR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "NB MAHOGANY BLVD AFTER MASTERS CR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:14 PM",
+        "location": "WB MAHOGANY BLVD AFTER MARQUIS CM",
+        "is_school": false
+      },
+      {
+        "time": "04:16 PM",
+        "location": "WB MAHOGANY BV AFTER MAHOGANY WY - W ARM",
+        "is_school": false
+      },
+      {
+        "time": "04:17 PM",
+        "location": "WB MAHOGANY BLVD AFTER MAHOGANY HTS (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R47"
+  },
+  {
+    "file": "R5 SEE SMS.pdf",
+    "stops": [
+      {
+        "time": "07:25 AM",
+        "location": "EB 21 ST BEFORE RIVER ROCK CRES (CTS) WEST ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:26 AM",
+        "location": "NB 21 ST AFTER RIVER ROCK CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:31 AM",
+        "location": "NB RIVERBEND DR AFTER RIVERBIRCH CR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:32 AM",
+        "location": "SB RIVERBEND DR AFTER RIVERSIDE WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB RIVERVALLEY DR AFTER RIVERVIEW PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "SB 18 ST AFTER RIVERVIEW CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB QUARRY PARK BLVD - N ARM AFTER QUARRY WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:43 AM",
+        "location": "SB DOUGLAS GLEN BV AFTER 300 DOUGLAS GLEN CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB DOUGLAS GLEN BLVD AFTER DOUGLAS GLEN PL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:46 AM",
+        "location": "EB DOUGLAS GLEN GATE AFTER DOUGLAS GLEN BLVD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SEE STUDENTS FROM/TO SMS",
+        "is_school": false
+      },
+      {
+        "time": "08:20 AM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false
+      },
+      {
+        "time": "03:20 PM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SEE STUDENTS FROM/TO SMS",
+        "is_school": false
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB DOUGLAS GLEN BLVD AFTER DOUGLAS GLEN GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:49 PM",
+        "location": "WB DOUGLAS GLEN BLVD AFTER DOUGLASGLEN PL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:50 PM",
+        "location": "NB DOUGLAS GLEN BLVD AFTER 200 DOUGLAS GLEN HE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:54 PM",
+        "location": "EB QUARRY PARK BLVD - N ARM AFTER QUARRY WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:57 PM",
+        "location": "EB 21 ST BEFORE RIVER ROCK CRES (CTS) WEST ARM",
+        "is_school": false
+      },
+      {
+        "time": "03:59 PM",
+        "location": "NB 21 ST AFTER RIVER ROCK CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "NB RIVERBEND DR AFTER RIVERBIRCH CR - N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB RIVERBEND DR AFTER RIVERSIDE WY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:09 PM",
+        "location": "EB RIVERVALLEY DR AFTER RIVERVIEW PARK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "SB 18 ST AFTER RIVERVIEW CL (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R5"
+  },
+  {
+    "file": "R51 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:32 AM",
+        "location": "SB AUBURN SPRINGS BLVD AFTER AUBURN BAY AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:34 AM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY GATE",
+        "is_school": false
+      },
+      {
+        "time": "07:38 AM",
+        "location": "NB AUBURN BAY BLVD AFTER AUBURN SOUND VIEW N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB AUBURN BAY BLVD AFTER AUTUMN GATE",
+        "is_school": false
+      },
+      {
+        "time": "07:42 AM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN HTS (CTS) S ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:44 AM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:51 PM",
+        "location": "SB AUBURN SPRINGS BLVD AFTER AUBURN BAY AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY ST (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY GATE",
+        "is_school": false
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB AUBURN BAY BLVD AFTER AUBURN SOUND VIEW N ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:59 PM",
+        "location": "EB AUBURN BAY BLVD AFTER AUTUMN GATE",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN HTS (CTS) S ARM",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN CL (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R51"
+  },
+  {
+    "file": "R53 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:23 AM",
+        "location": "WB OLD BANFF COACH RD AFTER PATTERSON BLVD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:27 AM",
+        "location": "WB COUGAR RIDGE DR AFTER COUGAR PLATEAU CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB COUGAR RIDGE DR AFTER COUGARSTONE GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:34 AM",
+        "location": "SB 85 ST AFTER 9 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:37 AM",
+        "location": "SB 85 ST AFTER ASPENSHIRE DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "SB ASPEN SUMMIT DR AFTER ASPEN SUMMIT BLVD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:51 PM",
+        "location": "NB ASPEN SUMMIT DR BEFORE ASPEN SUMMIT BLVD",
+        "is_school": false
+      },
+      {
+        "time": "03:54 PM",
+        "location": "NB 85 ST AFTER STRATHLEA AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB 85 ST AFTER 9 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "NB COUGAR RIDGE DR BEFORE COUGARSTONE GT",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "EB COUGAR RIDGE DR AFTER COUGAR PLATEAU WAY",
+        "is_school": false
+      },
+      {
+        "time": "04:11 PM",
+        "location": "EB OLD BANFF COACH RD AFTER PATTERSON BLVD (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R53"
+  },
+  {
+    "file": "R57 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "WB WALDEN DR AFTER WALDEN SQ (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:18 AM",
+        "location": "NB CHAPARRAL DR AFTER CHAPALA GATE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:20 AM",
+        "location": "EB CHAPARRAL DR AFTER CHAPARRAL CI W ARM CTS",
+        "is_school": false
+      },
+      {
+        "time": "07:22 AM",
+        "location": "EB CHAPPARAL DR AFTER CHAPPARAL WY SE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:24 AM",
+        "location": "EB CHAPALA WY AFTER CHAPMAN LI (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:29 AM",
+        "location": "NB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GRV N ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:31 AM",
+        "location": "SB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GDNS (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB SUNMILLS DR AFTER SUNVISTA CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:37 AM",
+        "location": "WB SUNMILLS DR AFTER SUNSET WAY E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB MIDRIDGE DR AFTER MIDVALLEY DR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "WB MIDRIDGE DR AFTER MIDGLEN WAY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:45 PM",
+        "location": "EB MIDRIDGE DR AFTER MIDRIDGE CRES (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB MIDLAKE BLVD AFTER MIDRIDGE DR S ARM",
+        "is_school": false
+      },
+      {
+        "time": "03:51 PM",
+        "location": "EB SUNMILLS DR AFTER SUNLAKE RD E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB SUNMILLS DR AFTER SUNVISTA CL (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:59 PM",
+        "location": "WB CHAPALA WAY AFTER CHAPMAN LINK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:01 PM",
+        "location": "WB CHAPARRAL DR AFTER CHAPARRAL WAY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:03 PM",
+        "location": "SB CHAPARRAL DRIVE AFTER CHAPALINA WAY (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB CHAPARRAL DR AFTER CHAPALINA TERR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "EB WALDEN DR AFTER WALDEN SQ (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:10 PM",
+        "location": "NB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GRV N ARM",
+        "is_school": false
+      },
+      {
+        "time": "04:12 PM",
+        "location": "SB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GDNS (CTS)",
+        "is_school": false
+      }
+    ],
+    "route_name": "R57"
+  },
+  {
+    "file": "R68 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:14 AM",
+        "location": "EB WALGROVE TERR BEFORE WALGROVE BLVD",
+        "is_school": false
+      },
+      {
+        "time": "07:17 AM",
+        "location": "SB LEGACY VIEW AFTER LEGACY MR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:20 AM",
+        "location": "NB LEGACY CIRCLE & AFTER LEGACY HEIGHTS",
+        "is_school": false
+      },
+      {
+        "time": "07:24 AM",
+        "location": "WB LEGACY VILLAGE WY BEFORE LEGACY ROW (GR SPACE)",
+        "is_school": false
+      },
+      {
+        "time": "07:32 AM",
+        "location": "SB SHERIFF KING ST SW AFTER 210 AVE SW (POND)",
+        "is_school": false
+      },
+      {
+        "time": "07:36 AM",
+        "location": "NB CREEKSTONE DR AFTER CREEKSTONE HEATH SW",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB BELMONT DR AFTER BELMONT CRES - S ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:44 AM",
+        "location": "WB YORKVILLE AVE AFTER YORKVILLE GREEN (MAILBOXES)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:56 PM",
+        "location": "EB YORKVILLE AVE AFTER YORKVILLE LINK SW",
+        "is_school": false
+      },
+      {
+        "time": "04:02 PM",
+        "location": "SB BELMONT DR AFTER BELMONT CM",
+        "is_school": false
+      },
+      {
+        "time": "04:04 PM",
+        "location": "SB SHERIFF KING ST SW AFTER 210 AVE SW (POND)",
+        "is_school": false
+      },
+      {
+        "time": "04:09 PM",
+        "location": "NB CREEKSTONE DR AFTER CREEKSTONE HEATH SW",
+        "is_school": false
+      },
+      {
+        "time": "04:16 PM",
+        "location": "EB LEGACY VILLAGE WY AFTER LEGACY BLVD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:18 PM",
+        "location": "SB LEGACY CIR AFTER LEGACY HTS (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:21 PM",
+        "location": "NB LEGACY VIEW AFTER LEGACY WOODS CIR (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:25 PM",
+        "location": "SB WALGROVE BLVD AFTER WALGROVE TERR",
+        "is_school": false
+      }
+    ],
+    "route_name": "R68"
+  },
+  {
+    "file": "R73 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:26 AM",
+        "location": "EB ELKTON DR AFTER ELMONT DR (GR SPACE)",
+        "is_school": false
+      },
+      {
+        "time": "07:30 AM",
+        "location": "SB SIERRA MORENA RD AFTER 34 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:37 AM",
+        "location": "EB RICHMOND RD AFTER 44 ST (SIDE STREET CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB RICHMOND RD AFTER 32 ST",
+        "is_school": false
+      },
+      {
+        "time": "07:46 AM",
+        "location": "SB 20 ST AFTER 38 AV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:59 AM",
+        "location": "SB ELBOW DR AFTER 70 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:25 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:35 PM",
+        "location": "NB ELBOW DR AFTER 70 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:45 PM",
+        "location": "NB 20 ST AFTER 40 AVE (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:54 PM",
+        "location": "WB RICHMOND RD AFTER 33 ST",
+        "is_school": false
+      },
+      {
+        "time": "03:56 PM",
+        "location": "WB RICHMOND RD AFTER 45 ST SW (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:02 PM",
+        "location": "WB 34 AVE AFTER SIERRA MORENA RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:05 PM",
+        "location": "WB ELKTON DR AFTER ELMONT DR",
+        "is_school": false
+      }
+    ],
+    "route_name": "R73"
+  },
+  {
+    "file": "R79 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "SB SETON CIR BEFORE SETON GARDENS AT PARK",
+        "is_school": false
+      },
+      {
+        "time": "07:18 AM",
+        "location": "EB 202 AVE AFTER SETONSTONE LNDG SE E ARM",
+        "is_school": false
+      },
+      {
+        "time": "07:28 AM",
+        "location": "EB MAHOGANY DR AFTER MAHOGANY PAR",
+        "is_school": false
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB COPPERFIELD BLVD AFTER COPPERFIELD GRV (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "07:43 AM",
+        "location": "NB COPPERFIELD BLVD AFTER COPPERSTONE RD (GREEN SPACE)",
+        "is_school": false
+      },
+      {
+        "time": "07:45 AM",
+        "location": "WB COPPERFIELD BLVD AFTER COPPERPOND LINK (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:25 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true
+      },
+      {
+        "time": "03:53 PM",
+        "location": "SB COPPERFIELD BLVD AFTER COPPERSTONE LI (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB COPPERFIELD BLVD AFTER COPPERSTONE RD (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "03:58 PM",
+        "location": "WB COPPERFIELD BLVD AFTER COPPERFIELD CR - E ARM (CTS)",
+        "is_school": false
+      },
+      {
+        "time": "04:07 PM",
+        "location": "WB MAHOGANY DR AFTER MAHOGANY PARADE",
+        "is_school": false
+      },
+      {
+        "time": "04:17 PM",
+        "location": "SB SETON CIR BEFORE SETON GARDENS AT PARK",
+        "is_school": false
+      },
+      {
+        "time": "04:21 PM",
+        "location": "EB 202 AVE AFTER SETONSTONE LNDG SE E ARM",
+        "is_school": false
+      }
+    ],
+    "route_name": "R79"
+  }
+]

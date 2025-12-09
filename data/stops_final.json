@@ -1,0 +1,3292 @@
+[
+  {
+    "file": "R2 SEE SMS SHS.pdf",
+    "stops": [
+      {
+        "time": "07:34 AM",
+        "location": "SB QUEENSLAND DR AFTER #400 QUEENSLAND PL (CTS)",
+        "is_school": false,
+        "clean_address": "QUEENSLAND DR & #400 QUEENSLAND PL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9359097,
+          "lng": -114.0187669
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "SB DEER RUN BV & DEERCROSS RD (CTS) NORTH ARM",
+        "is_school": false,
+        "clean_address": "DEER RUN BV & DEERCROSS RD NORTH ARM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.92697099999999,
+          "lng": -114.009749
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "WB DEER RUN DR AFTER DEER SIDE RD",
+        "is_school": false,
+        "clean_address": "DEER RUN DR & DEER SIDE RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9175716,
+          "lng": -114.005606
+        }
+      },
+      {
+        "time": "07:43 AM",
+        "location": "NB PARKLAND BLVD AFTER 146 AV (CTS)",
+        "is_school": false,
+        "clean_address": "PARKLAND BLVD & 146 AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91659629999999,
+          "lng": -114.0244946
+        }
+      },
+      {
+        "time": "07:47 AM",
+        "location": "EB LAKE BONAVISTA DR AFTER LAKE CRIMSON DR (CTS)",
+        "is_school": false,
+        "clean_address": "LAKE BONAVISTA DR & LAKE CRIMSON DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.93340449999999,
+          "lng": -114.038589
+        }
+      },
+      {
+        "time": "07:50 AM",
+        "location": "WB LAKE TWINTREE DR AFTER LAKE TWINTREE CR S ARM",
+        "is_school": false,
+        "clean_address": "LAKE TWINTREE DR & LAKE TWINTREE CR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9402126,
+          "lng": -114.0433179
+        }
+      },
+      {
+        "time": "07:52 AM",
+        "location": "NB ACADIA DR AFTER 120 AV (FUTURE CTS)",
+        "is_school": false,
+        "clean_address": "ACADIA DR & 120 AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9450553,
+          "lng": -114.0424127
+        }
+      },
+      {
+        "time": "08:00 AM",
+        "location": "NB FAIRMOUNT DR AFTER WILLOW PARK DR (CTS)",
+        "is_school": false,
+        "clean_address": "FAIRMOUNT DR & WILLOW PARK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9583641,
+          "lng": -114.0590736
+        }
+      },
+      {
+        "time": "08:07 AM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false,
+        "clean_address": "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9753538,
+          "lng": -114.0651153
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "08:20 AM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false,
+        "clean_address": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719,
+          "lng": -114.045917
+        }
+      },
+      {
+        "time": "03:15 PM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false,
+        "clean_address": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719,
+          "lng": -114.045917
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false,
+        "clean_address": "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9753538,
+          "lng": -114.0651153
+        }
+      },
+      {
+        "time": "03:33 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:42 PM",
+        "location": "EB WILLOWPARK DR AFTER FAIRMOUNT DR",
+        "is_school": false,
+        "clean_address": "WILLOWPARK DR & FAIRMOUNT DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9583641,
+          "lng": -114.0590736
+        }
+      },
+      {
+        "time": "03:46 PM",
+        "location": "SB ACADIA DR AFTER WILLINGDON BLVD",
+        "is_school": false,
+        "clean_address": "ACADIA DR & WILLINGDON BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9516954,
+          "lng": -114.0414391
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "SB ACADIA DR AFTER 120 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "ACADIA DR & 120 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9450553,
+          "lng": -114.0424127
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB LAKE TWINTREE DR AFTER LAKE TWINTREE CR - S ARM",
+        "is_school": false,
+        "clean_address": "LAKE TWINTREE DR & LAKE TWINTREE CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9402126,
+          "lng": -114.0433179
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB  LAKE CRIMSON DR AFTER LAKE BONAVISTA DR",
+        "is_school": false,
+        "clean_address": "LAKE CRIMSON DR & LAKE BONAVISTA DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.93340449999999,
+          "lng": -114.038589
+        }
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB PARKLAND BLVD BEFORE 146 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "PARKLAND BLVD & 146 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91659629999999,
+          "lng": -114.0244946
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB DEER RUN DR AFTER DEER SIDE RD (CTS)",
+        "is_school": false,
+        "clean_address": "DEER RUN DR & DEER SIDE RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9175716,
+          "lng": -114.005606
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "NB DEER RUN BLVD SE AFTER DEERWOOD RD SE E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "DEER RUN BLVD SE & DEERWOOD RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9282997,
+          "lng": -114.0106599
+        }
+      },
+      {
+        "time": "04:06 PM",
+        "location": "NB QUEENSLAND DR AFTER #600 QUEENSLAND PL (CTS)",
+        "is_school": false,
+        "clean_address": "QUEENSLAND DR & #600 QUEENSLAND PL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.94006659999999,
+          "lng": -114.0242897
+        }
+      },
+      {
+        "time": "01:22 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false,
+        "clean_address": "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9753538,
+          "lng": -114.0651153
+        }
+      },
+      {
+        "time": "01:29 PM",
+        "location": "EB WILLOWPARK DR AFTER FAIRMOUNT DR",
+        "is_school": false,
+        "clean_address": "WILLOWPARK DR & FAIRMOUNT DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9583641,
+          "lng": -114.0590736
+        }
+      },
+      {
+        "time": "01:33 PM",
+        "location": "SB ACADIA DR AFTER 120 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "ACADIA DR & 120 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9450553,
+          "lng": -114.0424127
+        }
+      },
+      {
+        "time": "01:37 PM",
+        "location": "EB LAKE TWINTREE DR AFTER LAKE TWINTREE CR - S ARM",
+        "is_school": false,
+        "clean_address": "LAKE TWINTREE DR & LAKE TWINTREE CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9402126,
+          "lng": -114.0433179
+        }
+      },
+      {
+        "time": "01:38 PM",
+        "location": "SB  LAKE CRIMSON DR AFTER LAKE BONAVISTA DR",
+        "is_school": false,
+        "clean_address": "LAKE CRIMSON DR & LAKE BONAVISTA DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.93340449999999,
+          "lng": -114.038589
+        }
+      },
+      {
+        "time": "01:43 PM",
+        "location": "SB PARKLAND BLVD BEFORE 146 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "PARKLAND BLVD & 146 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91659629999999,
+          "lng": -114.0244946
+        }
+      },
+      {
+        "time": "01:45 PM",
+        "location": "EB DEER RUN DR AFTER DEER SIDE RD (CTS)",
+        "is_school": false,
+        "clean_address": "DEER RUN DR & DEER SIDE RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9175716,
+          "lng": -114.005606
+        }
+      },
+      {
+        "time": "01:48 PM",
+        "location": "NB DEER RUN BLVD SE AFTER DEERWOOD RD SE E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "DEER RUN BLVD SE & DEERWOOD RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9282997,
+          "lng": -114.0106599
+        }
+      },
+      {
+        "time": "01:50 PM",
+        "location": "NB QUEENSLAND DR AFTER #600 QUEENSLAND PL (CTS)",
+        "is_school": false,
+        "clean_address": "QUEENSLAND DR & #600 QUEENSLAND PL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.94006659999999,
+          "lng": -114.0242897
+        }
+      }
+    ],
+    "route_name": "R2"
+  },
+  {
+    "file": "R24 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "SB SOMERSET DR AFTER SOMERSET GATE (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERSET DR & SOMERSET GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8991796,
+          "lng": -114.0770328
+        }
+      },
+      {
+        "time": "07:18 AM",
+        "location": "WB SOMERSET DR AFTER SOMERSET MR - S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERSET DR & SOMERSET MR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8998309,
+          "lng": -114.0899105
+        }
+      },
+      {
+        "time": "07:20 AM",
+        "location": "NB SOMERCREST ST AFTER SOMERSET DR (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERCREST ST & SOMERSET DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9004104,
+          "lng": -114.0892635
+        }
+      },
+      {
+        "time": "07:23 AM",
+        "location": "WB SHAWINIGAN DR AFTER SHAWFIELD DR  (CTS)",
+        "is_school": false,
+        "clean_address": "SHAWINIGAN DR & SHAWFIELD DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9052237,
+          "lng": -114.0809491
+        }
+      },
+      {
+        "time": "07:26 AM",
+        "location": "WB SHANNON AV BEFORE SHANNON CM (CTS)",
+        "is_school": false,
+        "clean_address": "SHANNON AV & SHANNON CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9095679,
+          "lng": -114.0953972
+        }
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB SHANNON DR BEFORE SHAWNESSY DR (MAILBOXES)",
+        "is_school": false,
+        "clean_address": "SHANNON DR & SHAWNESSY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9115468,
+          "lng": -114.0818251
+        }
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB MILLRISE DR AFTER MILLRISE WY (CTS)",
+        "is_school": false,
+        "clean_address": "MILLRISE DR & MILLRISE WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9175592,
+          "lng": -114.0817283
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB MILLVIEW RD BEFORE MILLVIEW PK SW",
+        "is_school": false,
+        "clean_address": "MILLVIEW RD & MILLVIEW PK SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9191089,
+          "lng": -114.0977291
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB EVERGREEN DR AFTER EVERGREEN PZ (CTS)",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN PZ, Calgary, AB",
+        "coordinates": {
+          "lat": 50.926007,
+          "lng": -114.094835
+        }
+      },
+      {
+        "time": "07:41 AM",
+        "location": "EB EVERGREEN DR AFTER EVERGREEN GRV (CTS)",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9260845,
+          "lng": -114.1002033
+        }
+      },
+      {
+        "time": "07:42 AM",
+        "location": "EB EVERGREEN DR AFTER EVERGREEN CL SW",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN CL SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9279322,
+          "lng": -114.0960646
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB JAMES MCKEVITT RD AFTER MILLRISE WAY SW CTS",
+        "is_school": false,
+        "clean_address": "JAMES MCKEVITT RD & MILLRISE WAY SW CTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.92141830000001,
+          "lng": -114.0811354
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB JAMES MCKEVITT RD AFTER SHAWNEE ST (CTS)",
+        "is_school": false,
+        "clean_address": "JAMES MCKEVITT RD & SHAWNEE ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.92141830000001,
+          "lng": -114.0811354
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB EVERGREEN DR AFTER EVERGREEN ST (CTS)",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.926007,
+          "lng": -114.094835
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB EVERGREEN DR BEFORE EVERGREEN HILL (CTS)",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN HILL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.92733279999999,
+          "lng": -114.1008477
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB EVERGREEN DR AFTER EVERGREEN ROW (CTS)",
+        "is_school": false,
+        "clean_address": "EVERGREEN DR & EVERGREEN ROW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.920876,
+          "lng": -114.1035299
+        }
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB MILLVIEW RD AFTER MILLVIEW PARK",
+        "is_school": false,
+        "clean_address": "MILLVIEW RD & MILLVIEW PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9191089,
+          "lng": -114.0977291
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB MILLRISE DR BEFORE MILLRISE WAY",
+        "is_school": false,
+        "clean_address": "MILLRISE DR & MILLRISE WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9175592,
+          "lng": -114.0817283
+        }
+      },
+      {
+        "time": "04:04 PM",
+        "location": "WB SHANNON DR AFTER SHAWNESSY DR",
+        "is_school": false,
+        "clean_address": "SHANNON DR & SHAWNESSY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9115468,
+          "lng": -114.0818251
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "WB SHANNON AV BEFORE SHANNON CM (CTS)",
+        "is_school": false,
+        "clean_address": "SHANNON AV & SHANNON CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9095679,
+          "lng": -114.0953972
+        }
+      },
+      {
+        "time": "04:12 PM",
+        "location": "EB SHAWINIGAN DR AFTER SHAWFIELD DR (CTS)",
+        "is_school": false,
+        "clean_address": "SHAWINIGAN DR & SHAWFIELD DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9052237,
+          "lng": -114.0809491
+        }
+      },
+      {
+        "time": "04:17 PM",
+        "location": "SB SOMERSET DR AFTER SOMERSET GATE (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERSET DR & SOMERSET GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8991796,
+          "lng": -114.0770328
+        }
+      },
+      {
+        "time": "04:19 PM",
+        "location": "WB SOMERSET DR AFTER SOMERSET MR - S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERSET DR & SOMERSET MR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8998309,
+          "lng": -114.0899105
+        }
+      },
+      {
+        "time": "04:22 PM",
+        "location": "NB SOMERCREST ST AFTER SOMERSET DR (CTS)",
+        "is_school": false,
+        "clean_address": "SOMERCREST ST & SOMERSET DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9004104,
+          "lng": -114.0892635
+        }
+      }
+    ],
+    "route_name": "R24"
+  },
+  {
+    "file": "R25 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "NB CRANSTON GATE AFTER CRANARCH LANDING (GR SPACE)",
+        "is_school": false,
+        "clean_address": "CRANSTON GATE & CRANARCH LANDING (GR SPACE), Calgary, AB",
+        "coordinates": {
+          "lat": 50.8728239,
+          "lng": -113.9709623
+        }
+      },
+      {
+        "time": "07:21 AM",
+        "location": "WB CRANSTON AV AFTER CRANBERRY RD (CTS)",
+        "is_school": false,
+        "clean_address": "CRANSTON AV & CRANBERRY RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8790871,
+          "lng": -113.9759573
+        }
+      },
+      {
+        "time": "07:23 AM",
+        "location": "NB CRANSTON DR E ARM AFTER CRANSTON WAY (CTS)",
+        "is_school": false,
+        "clean_address": "CRANSTON DR & CRANSTON WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8860699,
+          "lng": -113.98813
+        }
+      },
+      {
+        "time": "07:25 AM",
+        "location": "WB CRANSTON DR AFTER CRAMOND DR (CTS)",
+        "is_school": false,
+        "clean_address": "CRANSTON DR & CRAMOND DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89228379999999,
+          "lng": -113.9796033
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MCKENZIE DR (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BLVD & MCKENZIE DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.902166,
+          "lng": -113.990945
+        }
+      },
+      {
+        "time": "07:30 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MCKINLEY WY (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BLVD & MCKINLEY WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9059045,
+          "lng": -113.9889861
+        }
+      },
+      {
+        "time": "07:32 AM",
+        "location": "NB MCKENZIE LAKE BLVD AFTER MACKENZIE LAKE GATE (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BLVD & MACKENZIE LAKE GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9080182,
+          "lng": -113.9869235
+        }
+      },
+      {
+        "time": "07:35 AM",
+        "location": "NB MT MCKENZIE DR AFTER MT LORETTE CL (CTS)",
+        "is_school": false,
+        "clean_address": "MT MCKENZIE DR & MT LORETTE CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.920172,
+          "lng": -113.981595
+        }
+      },
+      {
+        "time": "07:37 AM",
+        "location": "NB MT MCKENZIE DR AFTER MT APEX GREEN (CTS)",
+        "is_school": false,
+        "clean_address": "MT MCKENZIE DR & MT APEX GREEN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9249386,
+          "lng": -113.9805164
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "NB DOUGLASDALE BV AFTER DOUGLAS RIDGE GREEN (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BV & DOUGLAS RIDGE GREEN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.936766,
+          "lng": -113.981514
+        }
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB DOUGLASDALE BLVD AFTER DOUGLAS WOODS HL (CTS #7454)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BLVD & DOUGLAS WOODS HL (CTS #7454), Calgary, AB",
+        "coordinates": {
+          "lat": 50.9430741,
+          "lng": -114.0031474
+        }
+      },
+      {
+        "time": "07:47 AM",
+        "location": "WB DOUGLASDALE BLVD AFTER DOUGLAS WOODS WY (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BLVD & DOUGLAS WOODS WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.94227799999999,
+          "lng": -114.000109
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:42 PM",
+        "location": "EB DOUGLASDALE BLVD AFTER DOUGLASBANK GDN (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BLVD & DOUGLASBANK GDN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9445513,
+          "lng": -114.0048844
+        }
+      },
+      {
+        "time": "03:44 PM",
+        "location": "SB DOUGLASDALE BV AFTER DOUGLAS VIEW PARK (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BV & DOUGLAS VIEW PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9345134,
+          "lng": -113.9824699
+        }
+      },
+      {
+        "time": "03:46 PM",
+        "location": "SB DOUGLASDALE BV AFTER DOUGLAS RIDGE GREEN (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLASDALE BV & DOUGLAS RIDGE GREEN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.936766,
+          "lng": -113.981514
+        }
+      },
+      {
+        "time": "03:49 PM",
+        "location": "SB MT MCKENZIE DR AFTER MT APEX GREEN  (CTS)",
+        "is_school": false,
+        "clean_address": "MT MCKENZIE DR & MT APEX GREEN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9249386,
+          "lng": -113.9805164
+        }
+      },
+      {
+        "time": "03:51 PM",
+        "location": "SB MT MCKENZIE DR AFTER MT BREWSTER CIR (CTS)",
+        "is_school": false,
+        "clean_address": "MT MCKENZIE DR & MT BREWSTER CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.920172,
+          "lng": -113.981595
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "SB MCKENZIE LAKE BLVD AFTER MOUNTAIN PARK CIR S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BLVD & MOUNTAIN PARK CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.913484,
+          "lng": -113.9867039
+        }
+      },
+      {
+        "time": "03:56 PM",
+        "location": "SB MCKENZIE LAKE BV AFTER MT SPARROWHAWK LANDING (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BV & MT SPARROWHAWK LANDING, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9059045,
+          "lng": -113.9889861
+        }
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB MCKENZIE LAKE BLVD AFTER MOUNTAIN PARK DR S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE LAKE BLVD & MOUNTAIN PARK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.902218,
+          "lng": -113.991176
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "SB CRANSTON DR AFTER CRANFIELD PARK (CTS)",
+        "is_school": false,
+        "clean_address": "CRANSTON DR & CRANFIELD PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89228379999999,
+          "lng": -113.9796033
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB CRANSTON DR EAST ARM AFTER CRANSTON WAY (CTS)",
+        "is_school": false,
+        "clean_address": "CRANSTON DR EAST ARM & CRANSTON WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.888513,
+          "lng": -113.97554
+        }
+      },
+      {
+        "time": "04:08 PM",
+        "location": "SB CRANARCH RD AFTER CRANSTON AV (CTS)",
+        "is_school": false,
+        "clean_address": "CRANARCH RD & CRANSTON AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8790871,
+          "lng": -113.9759573
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "SB CRANSTON GATE AFTER CRANARCH CM",
+        "is_school": false,
+        "clean_address": "CRANSTON GATE & CRANARCH CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8714986,
+          "lng": -113.9715092
+        }
+      }
+    ],
+    "route_name": "R25"
+  },
+  {
+    "file": "R27 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:21 AM",
+        "location": "WB SILVERADO BLVD AFTER SILVERADO PONDS WY (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO BLVD & SILVERADO PONDS WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8866919,
+          "lng": -114.073434
+        }
+      },
+      {
+        "time": "07:24 AM",
+        "location": "WB SILVERADO SKIES DR AFTER SILVERADO SKIES LINK (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO SKIES DR & SILVERADO SKIES LINK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.88793399999999,
+          "lng": -114.079339
+        }
+      },
+      {
+        "time": "07:27 AM",
+        "location": "SB SILVERADO RIDGE LINK AFTER SILVERADO SKIES DR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO RIDGE LINK & SILVERADO SKIES DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8886455,
+          "lng": -114.086266
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB SILVERADO BLVD AFTER SILVER CREST LANDING (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO BLVD & SILVER CREST LANDING, Calgary, AB",
+        "coordinates": {
+          "lat": 51.1028173,
+          "lng": -114.1941307
+        }
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB SILVERADO WY BEFORE SILVERADO PLAINS CIR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO WY & SILVERADO PLAINS CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8814755,
+          "lng": -114.0838684
+        }
+      },
+      {
+        "time": "07:33 AM",
+        "location": "EB SILVERADO WY AFTER SILVERADO DR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO WY & SILVERADO DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8812514,
+          "lng": -114.0730051
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "SB BRIDLEWOOD DR AFTER BRIDLEWOOD RD (CTS)",
+        "is_school": false,
+        "clean_address": "BRIDLEWOOD DR & BRIDLEWOOD RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9024183,
+          "lng": -114.1000085
+        }
+      },
+      {
+        "time": "07:41 AM",
+        "location": "WB BRIDLEWOOD AV AFTER BRIDLEWOOD CT (CTS)",
+        "is_school": false,
+        "clean_address": "BRIDLEWOOD AV & BRIDLEWOOD CT, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89736509999999,
+          "lng": -114.0993931
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "NB 24 ST BEFORE BRIDLECREST WY (CTS)",
+        "is_school": false,
+        "clean_address": "24 ST & BRIDLECREST WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9015095,
+          "lng": -114.1171526
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB BRIDLEWOOD DR AFTER BRIDLEWOOD RD (CTS)",
+        "is_school": false,
+        "clean_address": "BRIDLEWOOD DR & BRIDLEWOOD RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9024183,
+          "lng": -114.1000085
+        }
+      },
+      {
+        "time": "03:49 PM",
+        "location": "WB BRIDLEWOOD AV AFTER BRIDLEWOOD CT (CTS)",
+        "is_school": false,
+        "clean_address": "BRIDLEWOOD AV & BRIDLEWOOD CT, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89736509999999,
+          "lng": -114.0993931
+        }
+      },
+      {
+        "time": "03:52 PM",
+        "location": "NB 24 ST BEFORE BRIDLECREST WY (CTS)",
+        "is_school": false,
+        "clean_address": "24 ST & BRIDLECREST WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9015095,
+          "lng": -114.1171526
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "WB SILVERADO BLVD AFTER SILVERADO PONDS WY (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO BLVD & SILVERADO PONDS WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8866919,
+          "lng": -114.073434
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "WB SILVERADO SKIES DR AFTER SILVERADO SKIES LINK (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO SKIES DR & SILVERADO SKIES LINK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.88793399999999,
+          "lng": -114.079339
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB SILVERADO RIDGE LINK AFTER SILVERADO SKIES DR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO RIDGE LINK & SILVERADO SKIES DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8886455,
+          "lng": -114.086266
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB SILVERADO BLVD AFTER SILVER CREST LANDING (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO BLVD & SILVER CREST LANDING, Calgary, AB",
+        "coordinates": {
+          "lat": 51.1028173,
+          "lng": -114.1941307
+        }
+      },
+      {
+        "time": "04:09 PM",
+        "location": "EB SILVERADO WY BEFORE SILVERADO PLAINS CIR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO WY & SILVERADO PLAINS CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8814755,
+          "lng": -114.0838684
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "EB SILVERADO WY AFTER SILVERADO DR (CTS)",
+        "is_school": false,
+        "clean_address": "SILVERADO WY & SILVERADO DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8812514,
+          "lng": -114.0730051
+        }
+      }
+    ],
+    "route_name": "R27"
+  },
+  {
+    "file": "R28 SMS SHS.pdf",
+    "stops": [
+      {
+        "time": "07:13 AM",
+        "location": "WB 90 AVE AFTER 16 ST (CTS)",
+        "is_school": false,
+        "clean_address": "90 AVE & 16 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97219510000001,
+          "lng": -114.1004389
+        }
+      },
+      {
+        "time": "07:17 AM",
+        "location": "EB PALLISER DR AFTER 22 ST SW (CTS)",
+        "is_school": false,
+        "clean_address": "PALLISER DR & 22 ST SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9691987,
+          "lng": -114.1132592
+        }
+      },
+      {
+        "time": "07:19 AM",
+        "location": "SB PALLISER DR AFTER PUMPHILL GATE (CTS)",
+        "is_school": false,
+        "clean_address": "PALLISER DR & PUMPHILL GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9632917,
+          "lng": -114.1022229
+        }
+      },
+      {
+        "time": "07:22 AM",
+        "location": "SB 24 ST AFTER OAKFIELD DR (CTS)",
+        "is_school": false,
+        "clean_address": "24 ST & OAKFIELD DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.95409979999999,
+          "lng": -114.1178838
+        }
+      },
+      {
+        "time": "07:26 AM",
+        "location": "NB WOODBINE BV AFTER WOODMARK CRES S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BV & WOODMARK CRES, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9430884,
+          "lng": -114.1258923
+        }
+      },
+      {
+        "time": "07:28 AM",
+        "location": "WB WOODBINE BLVD AFTER WOODGLEN WY (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BLVD & WOODGLEN WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9468693,
+          "lng": -114.129662
+        }
+      },
+      {
+        "time": "07:30 AM",
+        "location": "SB WOODBINE BLVD AFTER WOODVALLEY DR N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BLVD & WOODVALLEY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.94147659999999,
+          "lng": -114.133245
+        }
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB WOODPARK BV AFTER WOODACRES DR (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BV & WOODACRES DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.93612599999999,
+          "lng": -114.1216826
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "EB WOODPARK BLVD BEFORE 22 ST (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BLVD & 22 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9357623,
+          "lng": -114.1140051
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB WOODPARK BLVD AFTER WOODVIEW DR (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BLVD & WOODVIEW DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9414673,
+          "lng": -114.1088571
+        }
+      },
+      {
+        "time": "07:44 AM",
+        "location": "SB ELBOW DR AFTER CANTERBURY DR S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & CANTERBURY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9478713,
+          "lng": -114.0846275
+        }
+      },
+      {
+        "time": "07:47 AM",
+        "location": "EB CANTERBURY DR S ARM AFTER CANYON MEADOWS DR (CTS)",
+        "is_school": false,
+        "clean_address": "CANTERBURY DR & CANYON MEADOWS DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9369051,
+          "lng": -114.0808174
+        }
+      },
+      {
+        "time": "07:50 AM",
+        "location": "NB CANTERBURY DR AFTER CANTRELL DR (CTS)",
+        "is_school": false,
+        "clean_address": "CANTERBURY DR & CANTRELL DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9428109,
+          "lng": -114.0756307
+        }
+      },
+      {
+        "time": "07:56 AM",
+        "location": "NB ELBOW DR AFTER SYLVESTER CRES (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & SYLVESTER CRES, Calgary, AB",
+        "coordinates": {
+          "lat": 50.95898099999999,
+          "lng": -114.084837
+        }
+      },
+      {
+        "time": "08:00 AM",
+        "location": "NB ELBOW DR AFTER 89 AV (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & 89 AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9735557,
+          "lng": -114.0845926
+        }
+      },
+      {
+        "time": "08:07 AM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false,
+        "clean_address": "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9753538,
+          "lng": -114.0651153
+        }
+      },
+      {
+        "time": "08:13 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH HIGH SCHOOL 315 86 AVE SE",
+        "is_school": false,
+        "clean_address": "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9753538,
+          "lng": -114.0651153
+        }
+      },
+      {
+        "time": "03:34 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB 90 AVE AFTER 16 ST (CTS)",
+        "is_school": false,
+        "clean_address": "90 AVE & 16 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97219510000001,
+          "lng": -114.1004389
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB PALLISER DR AFTER 22 ST SW (CTS)",
+        "is_school": false,
+        "clean_address": "PALLISER DR & 22 ST SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9691987,
+          "lng": -114.1132592
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB PALLISER DR AFTER PUMPHILL GATE (CTS)",
+        "is_school": false,
+        "clean_address": "PALLISER DR & PUMPHILL GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9632917,
+          "lng": -114.1022229
+        }
+      },
+      {
+        "time": "03:58 PM",
+        "location": "SB 24 ST AFTER OAKFIELD DR (CTS)",
+        "is_school": false,
+        "clean_address": "24 ST & OAKFIELD DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.95409979999999,
+          "lng": -114.1178838
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "NB WOODBINE BV AFTER WOODMARK CRES S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BV & WOODMARK CRES, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9430884,
+          "lng": -114.1258923
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "WB WOODBINE BLVD AFTER WOODGLEN WY (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BLVD & WOODGLEN WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9468693,
+          "lng": -114.129662
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB WOODBINE BLVD AFTER WOODVALLEY DR N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "WOODBINE BLVD & WOODVALLEY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.94147659999999,
+          "lng": -114.133245
+        }
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB WOODPARK BV AFTER WOODACRES DR (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BV & WOODACRES DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.93612599999999,
+          "lng": -114.1216826
+        }
+      },
+      {
+        "time": "04:10 PM",
+        "location": "EB WOODPARK BLVD BEFORE 22 ST (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BLVD & 22 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9357623,
+          "lng": -114.1140051
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "NB WOODPARK BLVD AFTER WOODVIEW DR (CTS)",
+        "is_school": false,
+        "clean_address": "WOODPARK BLVD & WOODVIEW DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9414673,
+          "lng": -114.1088571
+        }
+      },
+      {
+        "time": "04:18 PM",
+        "location": "SB ELBOW DR AFTER CANTERBURY DR S ARM (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & CANTERBURY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9478713,
+          "lng": -114.0846275
+        }
+      },
+      {
+        "time": "04:20 PM",
+        "location": "EB CANTERBURY DR S ARM AFTER CANYON MEADOWS DR (CTS)",
+        "is_school": false,
+        "clean_address": "CANTERBURY DR & CANYON MEADOWS DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9369051,
+          "lng": -114.0808174
+        }
+      },
+      {
+        "time": "04:23 PM",
+        "location": "NB CANTERBURY DR AFTER CANTRELL DR (CTS)",
+        "is_school": false,
+        "clean_address": "CANTERBURY DR & CANTRELL DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9428109,
+          "lng": -114.0756307
+        }
+      },
+      {
+        "time": "04:28 PM",
+        "location": "NB ELBOW DR AFTER SYLVESTER CRES (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & SYLVESTER CRES, Calgary, AB",
+        "coordinates": {
+          "lat": 50.95898099999999,
+          "lng": -114.084837
+        }
+      },
+      {
+        "time": "04:32 PM",
+        "location": "NB ELBOW DR AFTER 89 AV (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & 89 AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9735557,
+          "lng": -114.0845926
+        }
+      }
+    ],
+    "route_name": "R28"
+  },
+  {
+    "file": "R40 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:18 AM",
+        "location": "WB MCKENZIE TOWNE DR AFTER PROMENADE WY (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWNE DR & PROMENADE WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.910644,
+          "lng": -113.956487
+        }
+      },
+      {
+        "time": "07:20 AM",
+        "location": "WB MCKENZIE TOWNE DR AFTER ELGIN ESTATES HILL (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWNE DR & ELGIN ESTATES HILL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9067085,
+          "lng": -113.9634668
+        }
+      },
+      {
+        "time": "07:22 AM",
+        "location": "NB MCKENZIE TOWN DR AFTER ELGIN PARK RD - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWN DR & ELGIN PARK RD -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.908355,
+          "lng": -113.966982
+        }
+      },
+      {
+        "time": "07:26 AM",
+        "location": "EB PRESTWICK CIR AFTER PRESTWICK ST (CTS)",
+        "is_school": false,
+        "clean_address": "PRESTWICK CIR & PRESTWICK ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9266157,
+          "lng": -113.9667934
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB NEW BRIGHTON DR AFTER NEW BRIGHTON MR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON MR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91630499999999,
+          "lng": -113.953247
+        }
+      },
+      {
+        "time": "07:31 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON CM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9164064,
+          "lng": -113.9454707
+        }
+      },
+      {
+        "time": "07:33 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON PARK (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9173881,
+          "lng": -113.9372733
+        }
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON GRV (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91941629999999,
+          "lng": -113.9357777
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST PT (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & BRIGHTONCREST PT, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9233071,
+          "lng": -113.9383076
+        }
+      },
+      {
+        "time": "07:38 AM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST RISE W ARM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & BRIGHTONCREST RISE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9217611,
+          "lng": -113.9465941
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "WB NEW BRIGHTON DR AFTER NEW BRIGHTON HE (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON HE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213906,
+          "lng": -113.9461335
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:46 PM",
+        "location": "WB MCKENZIE TOWNE DR AFTER PROMENADE WY (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWNE DR & PROMENADE WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.910644,
+          "lng": -113.956487
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "WB MCKENZIE TOWNE DR AFTER ELGIN ESTATES HILL (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWNE DR & ELGIN ESTATES HILL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9067085,
+          "lng": -113.9634668
+        }
+      },
+      {
+        "time": "03:52 PM",
+        "location": "NB MCKENZIE TOWN DR AFTER ELGIN PARK RD - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MCKENZIE TOWN DR & ELGIN PARK RD -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.908355,
+          "lng": -113.966982
+        }
+      },
+      {
+        "time": "03:56 PM",
+        "location": "EB PRESTWICK CIR AFTER PRESTWICK ST (CTS)",
+        "is_school": false,
+        "clean_address": "PRESTWICK CIR & PRESTWICK ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9266157,
+          "lng": -113.9667934
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "SB NEW BRIGHTON DR AFTER NEW BRIGHTON MR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON MR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91630499999999,
+          "lng": -113.953247
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON CM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9164064,
+          "lng": -113.9454707
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON PARK (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9173881,
+          "lng": -113.9372733
+        }
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB NEW BRIGHTON DR AFTER NEW BRIGHTON GRV (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91941629999999,
+          "lng": -113.9357777
+        }
+      },
+      {
+        "time": "04:10 PM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST PT (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & BRIGHTONCREST PT, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9233071,
+          "lng": -113.9383076
+        }
+      },
+      {
+        "time": "04:13 PM",
+        "location": "WB NEW BRIGHTON DR AFTER BRIGHTONCREST RISE W ARM (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & BRIGHTONCREST RISE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9217611,
+          "lng": -113.9465941
+        }
+      },
+      {
+        "time": "04:15 PM",
+        "location": "WB NEW BRIGHTON DR AFTER NEW BRIGHTON HE (CTS)",
+        "is_school": false,
+        "clean_address": "NEW BRIGHTON DR & NEW BRIGHTON HE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213906,
+          "lng": -113.9461335
+        }
+      }
+    ],
+    "route_name": "R40"
+  },
+  {
+    "file": "R45 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:31 AM",
+        "location": "SB EVERSTONE DR AFTER FISH CREEK BLVD (EVERGREEN SCHOOL)",
+        "is_school": false,
+        "clean_address": "EVERSTONE DR & FISH CREEK BLVD (EVERGREEN SCHOOL), Calgary, AB",
+        "coordinates": {
+          "lat": 50.9169122,
+          "lng": -114.1065022
+        }
+      },
+      {
+        "time": "07:33 AM",
+        "location": "WB EVERRIDGE DR AFTER EVERSYDE ST (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERSYDE ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91119450000001,
+          "lng": -114.1089415
+        }
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB EVERRIDGE DR AFTER EVERMEADOW GATE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERMEADOW GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9110527,
+          "lng": -114.1215823
+        }
+      },
+      {
+        "time": "07:37 AM",
+        "location": "NB EVERRIDGE DR AFTER EVERMEADOW AVE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERMEADOW AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9139806,
+          "lng": -114.1235331
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB EVERRIDGE DR AFTER EVERHOLLOW RISE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERHOLLOW RISE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91748579999999,
+          "lng": -114.1240254
+        }
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB EVERCREEK BLUFFS CR (W ARM) BEFORE EVERCREEK BLUFFS",
+        "is_school": false,
+        "clean_address": "EVERCREEK BLUFFS CR (W ARM) & EVERCREEK BLUFFS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9222997,
+          "lng": -114.121979
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB FISH CREEK BV BEFORE EVERBROOK DR W ARM (CTS)",
+        "is_school": false,
+        "clean_address": "FISH CREEK BV & EVERBROOK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213848,
+          "lng": -114.1152033
+        }
+      },
+      {
+        "time": "07:47 AM",
+        "location": "SB FISH CREEK BLVD AFTER EVERBROOK DR E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "FISH CREEK BLVD & EVERBROOK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213848,
+          "lng": -114.1152033
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "SB EVERSTONE DR AFTER FISH CREEK BLVD (EVERGREEN SCHOOL)",
+        "is_school": false,
+        "clean_address": "EVERSTONE DR & FISH CREEK BLVD (EVERGREEN SCHOOL), Calgary, AB",
+        "coordinates": {
+          "lat": 50.9169122,
+          "lng": -114.1065022
+        }
+      },
+      {
+        "time": "03:52 PM",
+        "location": "WB EVERRIDGE DR AFTER EVERSYDE ST (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERSYDE ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91119450000001,
+          "lng": -114.1089415
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "WB EVERRIDGE DR AFTER EVERMEADOW GATE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERMEADOW GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9110527,
+          "lng": -114.1215823
+        }
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB EVERRIDGE DR AFTER EVERMEADOW AVE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERMEADOW AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9139806,
+          "lng": -114.1235331
+        }
+      },
+      {
+        "time": "03:59 PM",
+        "location": "NB EVERRIDGE DR AFTER EVERHOLLOW RISE (CTS)",
+        "is_school": false,
+        "clean_address": "EVERRIDGE DR & EVERHOLLOW RISE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91748579999999,
+          "lng": -114.1240254
+        }
+      },
+      {
+        "time": "04:02 PM",
+        "location": "NB EVERCREEK BLUFFS CR (W ARM) BEFORE EVERCREEK BLUFFS",
+        "is_school": false,
+        "clean_address": "EVERCREEK BLUFFS CR (W ARM) & EVERCREEK BLUFFS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9222997,
+          "lng": -114.121979
+        }
+      },
+      {
+        "time": "04:04 PM",
+        "location": "EB FISH CREEK BV BEFORE EVERBROOK DR W ARM (CTS)",
+        "is_school": false,
+        "clean_address": "FISH CREEK BV & EVERBROOK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213848,
+          "lng": -114.1152033
+        }
+      },
+      {
+        "time": "04:09 PM",
+        "location": "SB FISH CREEK BLVD AFTER EVERBROOK DR E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "FISH CREEK BLVD & EVERBROOK DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9213848,
+          "lng": -114.1152033
+        }
+      }
+    ],
+    "route_name": "R45"
+  },
+  {
+    "file": "R47 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:26 AM",
+        "location": "EB MASTERS AVE AFTER MARINE DR (CTS) S ARM",
+        "is_school": false,
+        "clean_address": "MASTERS AVE & MARINE DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.895039,
+          "lng": -113.929212
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "EB MASTERS RD BEFORE MAGNOLIA TERR (CTS)",
+        "is_school": false,
+        "clean_address": "MASTERS RD & MAGNOLIA TERR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8922985,
+          "lng": -113.9130324
+        }
+      },
+      {
+        "time": "07:32 AM",
+        "location": "NB MAHOGANY BLVD AFTER MASTERS CR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MASTERS CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.896605,
+          "lng": -113.9119949
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB MAHOGANY BLVD AFTER MARQUIS CM",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MARQUIS CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9023629,
+          "lng": -113.9220407
+        }
+      },
+      {
+        "time": "07:38 AM",
+        "location": "WB MAHOGANY BV AFTER MAHOGANY WY - W ARM",
+        "is_school": false,
+        "clean_address": "MAHOGANY BV & MAHOGANY WY -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9023957,
+          "lng": -113.9283957
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "WB MAHOGANY BLVD AFTER MAHOGANY HTS (CTS)",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MAHOGANY HTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.90250529999999,
+          "lng": -113.9329046
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "04:06 PM",
+        "location": "EB MASTERS AVE AFTER MARINE DR (CTS) S ARM",
+        "is_school": false,
+        "clean_address": "MASTERS AVE & MARINE DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.895039,
+          "lng": -113.929212
+        }
+      },
+      {
+        "time": "04:08 PM",
+        "location": "EB MASTERS RD BEFORE MAGNOLIA TERR (CTS)",
+        "is_school": false,
+        "clean_address": "MASTERS RD & MAGNOLIA TERR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8922985,
+          "lng": -113.9130324
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "NB MAHOGANY BLVD AFTER MASTERS CR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MASTERS CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.896605,
+          "lng": -113.9119949
+        }
+      },
+      {
+        "time": "04:14 PM",
+        "location": "WB MAHOGANY BLVD AFTER MARQUIS CM",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MARQUIS CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9023629,
+          "lng": -113.9220407
+        }
+      },
+      {
+        "time": "04:16 PM",
+        "location": "WB MAHOGANY BV AFTER MAHOGANY WY - W ARM",
+        "is_school": false,
+        "clean_address": "MAHOGANY BV & MAHOGANY WY -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9023957,
+          "lng": -113.9283957
+        }
+      },
+      {
+        "time": "04:17 PM",
+        "location": "WB MAHOGANY BLVD AFTER MAHOGANY HTS (CTS)",
+        "is_school": false,
+        "clean_address": "MAHOGANY BLVD & MAHOGANY HTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.90250529999999,
+          "lng": -113.9329046
+        }
+      }
+    ],
+    "route_name": "R47"
+  },
+  {
+    "file": "R5 SEE SMS.pdf",
+    "stops": [
+      {
+        "time": "07:25 AM",
+        "location": "EB 21 ST BEFORE RIVER ROCK CRES (CTS) WEST ARM",
+        "is_school": false,
+        "clean_address": "21 ST & RIVER ROCK CRES WEST ARM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719040000001,
+          "lng": -114.0093698
+        }
+      },
+      {
+        "time": "07:26 AM",
+        "location": "NB 21 ST AFTER RIVER ROCK CIR (CTS)",
+        "is_school": false,
+        "clean_address": "21 ST & RIVER ROCK CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9705021,
+          "lng": -114.0073595
+        }
+      },
+      {
+        "time": "07:31 AM",
+        "location": "NB RIVERBEND DR AFTER RIVERBIRCH CR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERBEND DR & RIVERBIRCH CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9765692,
+          "lng": -114.0187931
+        }
+      },
+      {
+        "time": "07:32 AM",
+        "location": "SB RIVERBEND DR AFTER RIVERSIDE WY (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERBEND DR & RIVERSIDE WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9806192,
+          "lng": -114.0244882
+        }
+      },
+      {
+        "time": "07:34 AM",
+        "location": "EB RIVERVALLEY DR AFTER RIVERVIEW PARK (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERVALLEY DR & RIVERVIEW PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9733058,
+          "lng": -114.0205387
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "SB 18 ST AFTER RIVERVIEW CL (CTS)",
+        "is_school": false,
+        "clean_address": "18 ST & RIVERVIEW CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9701472,
+          "lng": -114.015258
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB QUARRY PARK BLVD - N ARM AFTER QUARRY WY (CTS)",
+        "is_school": false,
+        "clean_address": "QUARRY PARK BLVD - & QUARRY WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9636984,
+          "lng": -114.0160717
+        }
+      },
+      {
+        "time": "07:43 AM",
+        "location": "SB DOUGLAS GLEN BV AFTER 300 DOUGLAS GLEN CL (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN BV & 300 DOUGLAS GLEN CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9548525,
+          "lng": -114.0106285
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "EB DOUGLAS GLEN BLVD AFTER DOUGLAS GLEN PL (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN BLVD & DOUGLAS GLEN PL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.950969,
+          "lng": -114.0084239
+        }
+      },
+      {
+        "time": "07:46 AM",
+        "location": "EB DOUGLAS GLEN GATE AFTER DOUGLAS GLEN BLVD (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN GATE & DOUGLAS GLEN BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.954563,
+          "lng": -114.0036832
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SEE STUDENTS FROM/TO SMS",
+        "is_school": false,
+        "clean_address": "SEE STUDENTS FROM/TO SMS, Calgary, AB",
+        "coordinates": {
+          "lat": 51.04473309999999,
+          "lng": -114.0718831
+        }
+      },
+      {
+        "time": "08:20 AM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false,
+        "clean_address": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719,
+          "lng": -114.045917
+        }
+      },
+      {
+        "time": "03:20 PM",
+        "location": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE",
+        "is_school": false,
+        "clean_address": "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719,
+          "lng": -114.045917
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SEE STUDENTS FROM/TO SMS",
+        "is_school": false,
+        "clean_address": "SEE STUDENTS FROM/TO SMS, Calgary, AB",
+        "coordinates": {
+          "lat": 51.04473309999999,
+          "lng": -114.0718831
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB DOUGLAS GLEN BLVD AFTER DOUGLAS GLEN GATE (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN BLVD & DOUGLAS GLEN GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.954563,
+          "lng": -114.0036832
+        }
+      },
+      {
+        "time": "03:49 PM",
+        "location": "WB DOUGLAS GLEN BLVD AFTER DOUGLASGLEN PL (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN BLVD & DOUGLASGLEN PL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.950969,
+          "lng": -114.0084239
+        }
+      },
+      {
+        "time": "03:50 PM",
+        "location": "NB DOUGLAS GLEN BLVD AFTER 200 DOUGLAS GLEN HE (CTS)",
+        "is_school": false,
+        "clean_address": "DOUGLAS GLEN BLVD & 200 DOUGLAS GLEN HE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.95486690000001,
+          "lng": -114.0033652
+        }
+      },
+      {
+        "time": "03:54 PM",
+        "location": "EB QUARRY PARK BLVD - N ARM AFTER QUARRY WY (CTS)",
+        "is_school": false,
+        "clean_address": "QUARRY PARK BLVD - & QUARRY WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9636984,
+          "lng": -114.0160717
+        }
+      },
+      {
+        "time": "03:57 PM",
+        "location": "EB 21 ST BEFORE RIVER ROCK CRES (CTS) WEST ARM",
+        "is_school": false,
+        "clean_address": "21 ST & RIVER ROCK CRES WEST ARM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.96719040000001,
+          "lng": -114.0093698
+        }
+      },
+      {
+        "time": "03:59 PM",
+        "location": "NB 21 ST AFTER RIVER ROCK CIR (CTS)",
+        "is_school": false,
+        "clean_address": "21 ST & RIVER ROCK CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9705021,
+          "lng": -114.0073595
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "NB RIVERBEND DR AFTER RIVERBIRCH CR - N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERBEND DR & RIVERBIRCH CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9765692,
+          "lng": -114.0187931
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "SB RIVERBEND DR AFTER RIVERSIDE WY (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERBEND DR & RIVERSIDE WY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9806192,
+          "lng": -114.0244882
+        }
+      },
+      {
+        "time": "04:09 PM",
+        "location": "EB RIVERVALLEY DR AFTER RIVERVIEW PARK (CTS)",
+        "is_school": false,
+        "clean_address": "RIVERVALLEY DR & RIVERVIEW PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9733058,
+          "lng": -114.0205387
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "SB 18 ST AFTER RIVERVIEW CL (CTS)",
+        "is_school": false,
+        "clean_address": "18 ST & RIVERVIEW CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9701472,
+          "lng": -114.015258
+        }
+      }
+    ],
+    "route_name": "R5"
+  },
+  {
+    "file": "R51 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:32 AM",
+        "location": "SB AUBURN SPRINGS BLVD AFTER AUBURN BAY AV (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN SPRINGS BLVD & AUBURN BAY AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.891323,
+          "lng": -113.9470837
+        }
+      },
+      {
+        "time": "07:34 AM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY ST (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN BAY ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.886663,
+          "lng": -113.9508779
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY GATE",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN BAY GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.884932,
+          "lng": -113.958606
+        }
+      },
+      {
+        "time": "07:38 AM",
+        "location": "NB AUBURN BAY BLVD AFTER AUBURN SOUND VIEW N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN SOUND VIEW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8847837,
+          "lng": -113.9630054
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB AUBURN BAY BLVD AFTER AUTUMN GATE",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUTUMN GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89687319999999,
+          "lng": -113.9653167
+        }
+      },
+      {
+        "time": "07:42 AM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN HTS (CTS) S ARM",
+        "is_school": false,
+        "clean_address": "AUBURN BAY DR & AUBURN GLEN HTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.895697,
+          "lng": -113.9550555
+        }
+      },
+      {
+        "time": "07:44 AM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN CL (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY DR & AUBURN GLEN CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8987527,
+          "lng": -113.9508418
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:51 PM",
+        "location": "SB AUBURN SPRINGS BLVD AFTER AUBURN BAY AV (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN SPRINGS BLVD & AUBURN BAY AV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.891323,
+          "lng": -113.9470837
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY ST (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN BAY ST, Calgary, AB",
+        "coordinates": {
+          "lat": 50.886663,
+          "lng": -113.9508779
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "WB AUBURN BAY BLVD AFTER AUBURN BAY GATE",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN BAY GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.884932,
+          "lng": -113.958606
+        }
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB AUBURN BAY BLVD AFTER AUBURN SOUND VIEW N ARM (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUBURN SOUND VIEW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8847837,
+          "lng": -113.9630054
+        }
+      },
+      {
+        "time": "03:59 PM",
+        "location": "EB AUBURN BAY BLVD AFTER AUTUMN GATE",
+        "is_school": false,
+        "clean_address": "AUBURN BAY BLVD & AUTUMN GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89687319999999,
+          "lng": -113.9653167
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN HTS (CTS) S ARM",
+        "is_school": false,
+        "clean_address": "AUBURN BAY DR & AUBURN GLEN HTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.895697,
+          "lng": -113.9550555
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "EB AUBURN BAY DR AFTER AUBURN GLEN CL (CTS)",
+        "is_school": false,
+        "clean_address": "AUBURN BAY DR & AUBURN GLEN CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8987527,
+          "lng": -113.9508418
+        }
+      }
+    ],
+    "route_name": "R51"
+  },
+  {
+    "file": "R53 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:23 AM",
+        "location": "WB OLD BANFF COACH RD AFTER PATTERSON BLVD (CTS)",
+        "is_school": false,
+        "clean_address": "OLD BANFF COACH RD & PATTERSON BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0600612,
+          "lng": -114.1798679
+        }
+      },
+      {
+        "time": "07:27 AM",
+        "location": "WB COUGAR RIDGE DR AFTER COUGAR PLATEAU CIR (CTS)",
+        "is_school": false,
+        "clean_address": "COUGAR RIDGE DR & COUGAR PLATEAU CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0717228,
+          "lng": -114.2068006
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "SB COUGAR RIDGE DR AFTER COUGARSTONE GATE (CTS)",
+        "is_school": false,
+        "clean_address": "COUGAR RIDGE DR & COUGARSTONE GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0725642,
+          "lng": -114.219473
+        }
+      },
+      {
+        "time": "07:34 AM",
+        "location": "SB 85 ST AFTER 9 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "85 ST & 9 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0596215,
+          "lng": -114.2110753
+        }
+      },
+      {
+        "time": "07:37 AM",
+        "location": "SB 85 ST AFTER ASPENSHIRE DR (CTS)",
+        "is_school": false,
+        "clean_address": "85 ST & ASPENSHIRE DR, Calgary, AB",
+        "coordinates": {
+          "lat": 51.04886699999999,
+          "lng": -114.2110623
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "SB ASPEN SUMMIT DR AFTER ASPEN SUMMIT BLVD (CTS)",
+        "is_school": false,
+        "clean_address": "ASPEN SUMMIT DR & ASPEN SUMMIT BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 51.04328049999999,
+          "lng": -114.2050986
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:51 PM",
+        "location": "NB ASPEN SUMMIT DR BEFORE ASPEN SUMMIT BLVD",
+        "is_school": false,
+        "clean_address": "ASPEN SUMMIT DR & ASPEN SUMMIT BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 51.04328049999999,
+          "lng": -114.2050986
+        }
+      },
+      {
+        "time": "03:54 PM",
+        "location": "NB 85 ST AFTER STRATHLEA AV (CTS)",
+        "is_school": false,
+        "clean_address": "85 ST & STRATHLEA AV, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0488532,
+          "lng": -114.2108712
+        }
+      },
+      {
+        "time": "03:57 PM",
+        "location": "NB 85 ST AFTER 9 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "85 ST & 9 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0596215,
+          "lng": -114.2110753
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "NB COUGAR RIDGE DR BEFORE COUGARSTONE GT",
+        "is_school": false,
+        "clean_address": "COUGAR RIDGE DR & COUGARSTONE GT, Calgary, AB",
+        "coordinates": {
+          "lat": 51.071426,
+          "lng": -114.2105587
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "EB COUGAR RIDGE DR AFTER COUGAR PLATEAU WAY",
+        "is_school": false,
+        "clean_address": "COUGAR RIDGE DR & COUGAR PLATEAU WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0717228,
+          "lng": -114.2068006
+        }
+      },
+      {
+        "time": "04:11 PM",
+        "location": "EB OLD BANFF COACH RD AFTER PATTERSON BLVD (CTS)",
+        "is_school": false,
+        "clean_address": "OLD BANFF COACH RD & PATTERSON BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0600612,
+          "lng": -114.1798679
+        }
+      }
+    ],
+    "route_name": "R53"
+  },
+  {
+    "file": "R57 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "WB WALDEN DR AFTER WALDEN SQ (CTS)",
+        "is_school": false,
+        "clean_address": "WALDEN DR & WALDEN SQ, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8744331,
+          "lng": -114.0312749
+        }
+      },
+      {
+        "time": "07:18 AM",
+        "location": "NB CHAPARRAL DR AFTER CHAPALA GATE (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL DR & CHAPALA GATE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.87975059999999,
+          "lng": -114.0374846
+        }
+      },
+      {
+        "time": "07:20 AM",
+        "location": "EB CHAPARRAL DR AFTER CHAPARRAL CI W ARM CTS",
+        "is_school": false,
+        "clean_address": "CHAPARRAL DR & CHAPARRAL CI CTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.88760749999999,
+          "lng": -114.0430459
+        }
+      },
+      {
+        "time": "07:22 AM",
+        "location": "EB CHAPPARAL DR AFTER CHAPPARAL WY SE (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPPARAL DR & CHAPPARAL WY SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8866162,
+          "lng": -114.0318846
+        }
+      },
+      {
+        "time": "07:24 AM",
+        "location": "EB CHAPALA WY AFTER CHAPMAN LI (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPALA WY & CHAPMAN LI, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8806913,
+          "lng": -114.0259335
+        }
+      },
+      {
+        "time": "07:29 AM",
+        "location": "NB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GRV N ARM",
+        "is_school": false,
+        "clean_address": "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8827647,
+          "lng": -114.0149551
+        }
+      },
+      {
+        "time": "07:31 AM",
+        "location": "SB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GDNS (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GDNS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8800105,
+          "lng": -114.0136322
+        }
+      },
+      {
+        "time": "07:35 AM",
+        "location": "WB SUNMILLS DR AFTER SUNVISTA CL (CTS)",
+        "is_school": false,
+        "clean_address": "SUNMILLS DR & SUNVISTA CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8978174,
+          "lng": -114.032954
+        }
+      },
+      {
+        "time": "07:37 AM",
+        "location": "WB SUNMILLS DR AFTER SUNSET WAY E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "SUNMILLS DR & SUNSET WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89828410000001,
+          "lng": -114.036951
+        }
+      },
+      {
+        "time": "07:42 AM",
+        "location": "NB MIDRIDGE DR AFTER MIDVALLEY DR (CTS)",
+        "is_school": false,
+        "clean_address": "MIDRIDGE DR & MIDVALLEY DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9153796,
+          "lng": -114.0476907
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "WB MIDRIDGE DR AFTER MIDGLEN WAY (CTS)",
+        "is_school": false,
+        "clean_address": "MIDRIDGE DR & MIDGLEN WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.918704,
+          "lng": -114.0526042
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:45 PM",
+        "location": "EB MIDRIDGE DR AFTER MIDRIDGE CRES (CTS)",
+        "is_school": false,
+        "clean_address": "MIDRIDGE DR & MIDRIDGE CRES, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91881069999999,
+          "lng": -114.0558771
+        }
+      },
+      {
+        "time": "03:47 PM",
+        "location": "SB MIDLAKE BLVD AFTER MIDRIDGE DR S ARM",
+        "is_school": false,
+        "clean_address": "MIDLAKE BLVD & MIDRIDGE DR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.91491970000001,
+          "lng": -114.0616921
+        }
+      },
+      {
+        "time": "03:51 PM",
+        "location": "EB SUNMILLS DR AFTER SUNLAKE RD E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "SUNMILLS DR & SUNLAKE RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.897865,
+          "lng": -114.0384944
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "EB SUNMILLS DR AFTER SUNVISTA CL (CTS)",
+        "is_school": false,
+        "clean_address": "SUNMILLS DR & SUNVISTA CL, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8978174,
+          "lng": -114.032954
+        }
+      },
+      {
+        "time": "03:59 PM",
+        "location": "WB CHAPALA WAY AFTER CHAPMAN LINK (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPALA WAY & CHAPMAN LINK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8808126,
+          "lng": -114.0272069
+        }
+      },
+      {
+        "time": "04:01 PM",
+        "location": "WB CHAPARRAL DR AFTER CHAPARRAL WAY (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL DR & CHAPARRAL WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8866162,
+          "lng": -114.0318846
+        }
+      },
+      {
+        "time": "04:03 PM",
+        "location": "SB CHAPARRAL DRIVE AFTER CHAPALINA WAY (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL DRIVE & CHAPALINA WAY, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8869445,
+          "lng": -114.0458559
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "SB CHAPARRAL DR AFTER CHAPALINA TERR (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL DR & CHAPALINA TERR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.87975059999999,
+          "lng": -114.0374846
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "EB WALDEN DR AFTER WALDEN SQ (CTS)",
+        "is_school": false,
+        "clean_address": "WALDEN DR & WALDEN SQ, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8744331,
+          "lng": -114.0312749
+        }
+      },
+      {
+        "time": "04:10 PM",
+        "location": "NB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GRV N ARM",
+        "is_school": false,
+        "clean_address": "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8827647,
+          "lng": -114.0149551
+        }
+      },
+      {
+        "time": "04:12 PM",
+        "location": "SB CHAPARRAL VALLEY DR AFTER CHAPARRAL VALLEY GDNS (CTS)",
+        "is_school": false,
+        "clean_address": "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GDNS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8800105,
+          "lng": -114.0136322
+        }
+      }
+    ],
+    "route_name": "R57"
+  },
+  {
+    "file": "R68 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:14 AM",
+        "location": "EB WALGROVE TERR BEFORE WALGROVE BLVD",
+        "is_school": false,
+        "clean_address": "WALGROVE TERR & WALGROVE BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8638104,
+          "lng": -114.013239
+        }
+      },
+      {
+        "time": "07:17 AM",
+        "location": "SB LEGACY VIEW AFTER LEGACY MR (CTS)",
+        "is_school": false,
+        "clean_address": "LEGACY VIEW & LEGACY MR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.857996,
+          "lng": -114.0094502
+        }
+      },
+      {
+        "time": "07:20 AM",
+        "location": "NB LEGACY CIRCLE & AFTER LEGACY HEIGHTS",
+        "is_school": false,
+        "clean_address": "LEGACY CIRCLE & & LEGACY HEIGHTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8555372,
+          "lng": -114.0153975
+        }
+      },
+      {
+        "time": "07:24 AM",
+        "location": "WB LEGACY VILLAGE WY BEFORE LEGACY ROW (GR SPACE)",
+        "is_school": false,
+        "clean_address": "LEGACY VILLAGE WY & LEGACY ROW (GR SPACE), Calgary, AB",
+        "coordinates": {
+          "lat": 50.8573827,
+          "lng": -114.0200453
+        }
+      },
+      {
+        "time": "07:32 AM",
+        "location": "SB SHERIFF KING ST SW AFTER 210 AVE SW (POND)",
+        "is_school": false,
+        "clean_address": "SHERIFF KING ST SW & 210 AVE SW (POND), Calgary, AB",
+        "coordinates": {
+          "lat": 50.86306090000001,
+          "lng": -114.0708434
+        }
+      },
+      {
+        "time": "07:36 AM",
+        "location": "NB CREEKSTONE DR AFTER CREEKSTONE HEATH SW",
+        "is_school": false,
+        "clean_address": "CREEKSTONE DR & CREEKSTONE HEATH SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8610078,
+          "lng": -114.0648786
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB BELMONT DR AFTER BELMONT CRES - S ARM",
+        "is_school": false,
+        "clean_address": "BELMONT DR & BELMONT CRES -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8679291,
+          "lng": -114.0645408
+        }
+      },
+      {
+        "time": "07:44 AM",
+        "location": "WB YORKVILLE AVE AFTER YORKVILLE GREEN (MAILBOXES)",
+        "is_school": false,
+        "clean_address": "YORKVILLE AVE & YORKVILLE GREEN, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8751991,
+          "lng": -114.0767506
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:30 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:56 PM",
+        "location": "EB YORKVILLE AVE AFTER YORKVILLE LINK SW",
+        "is_school": false,
+        "clean_address": "YORKVILLE AVE & YORKVILLE LINK SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8752077,
+          "lng": -114.0757573
+        }
+      },
+      {
+        "time": "04:02 PM",
+        "location": "SB BELMONT DR AFTER BELMONT CM",
+        "is_school": false,
+        "clean_address": "BELMONT DR & BELMONT CM, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8687634,
+          "lng": -114.0676027
+        }
+      },
+      {
+        "time": "04:04 PM",
+        "location": "SB SHERIFF KING ST SW AFTER 210 AVE SW (POND)",
+        "is_school": false,
+        "clean_address": "SHERIFF KING ST SW & 210 AVE SW (POND), Calgary, AB",
+        "coordinates": {
+          "lat": 50.86306090000001,
+          "lng": -114.0708434
+        }
+      },
+      {
+        "time": "04:09 PM",
+        "location": "NB CREEKSTONE DR AFTER CREEKSTONE HEATH SW",
+        "is_school": false,
+        "clean_address": "CREEKSTONE DR & CREEKSTONE HEATH SW, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8610078,
+          "lng": -114.0648786
+        }
+      },
+      {
+        "time": "04:16 PM",
+        "location": "EB LEGACY VILLAGE WY AFTER LEGACY BLVD (CTS)",
+        "is_school": false,
+        "clean_address": "LEGACY VILLAGE WY & LEGACY BLVD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8571946,
+          "lng": -114.021385
+        }
+      },
+      {
+        "time": "04:18 PM",
+        "location": "SB LEGACY CIR AFTER LEGACY HTS (CTS)",
+        "is_school": false,
+        "clean_address": "LEGACY CIR & LEGACY HTS, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8555372,
+          "lng": -114.0153975
+        }
+      },
+      {
+        "time": "04:21 PM",
+        "location": "NB LEGACY VIEW AFTER LEGACY WOODS CIR (CTS)",
+        "is_school": false,
+        "clean_address": "LEGACY VIEW & LEGACY WOODS CIR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8572259,
+          "lng": -114.0098499
+        }
+      },
+      {
+        "time": "04:25 PM",
+        "location": "SB WALGROVE BLVD AFTER WALGROVE TERR",
+        "is_school": false,
+        "clean_address": "WALGROVE BLVD & WALGROVE TERR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8638104,
+          "lng": -114.013239
+        }
+      }
+    ],
+    "route_name": "R68"
+  },
+  {
+    "file": "R73 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:26 AM",
+        "location": "EB ELKTON DR AFTER ELMONT DR (GR SPACE)",
+        "is_school": false,
+        "clean_address": "ELKTON DR & ELMONT DR (GR SPACE), Calgary, AB",
+        "coordinates": {
+          "lat": 51.023324,
+          "lng": -114.194989
+        }
+      },
+      {
+        "time": "07:30 AM",
+        "location": "SB SIERRA MORENA RD AFTER 34 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "SIERRA MORENA RD & 34 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 51.023302,
+          "lng": -114.184403
+        }
+      },
+      {
+        "time": "07:37 AM",
+        "location": "EB RICHMOND RD AFTER 44 ST (SIDE STREET CTS)",
+        "is_school": false,
+        "clean_address": "RICHMOND RD & 44 ST (SIDE STREET CTS), Calgary, AB",
+        "coordinates": {
+          "lat": 51.0191647,
+          "lng": -114.1517308
+        }
+      },
+      {
+        "time": "07:40 AM",
+        "location": "EB RICHMOND RD AFTER 32 ST",
+        "is_school": false,
+        "clean_address": "RICHMOND RD & 32 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 51.024549,
+          "lng": -114.134137
+        }
+      },
+      {
+        "time": "07:46 AM",
+        "location": "SB 20 ST AFTER 38 AV (CTS)",
+        "is_school": false,
+        "clean_address": "20 ST & 38 AV, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0196702,
+          "lng": -114.109235
+        }
+      },
+      {
+        "time": "07:59 AM",
+        "location": "SB ELBOW DR AFTER 70 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & 70 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.990547,
+          "lng": -114.0831605
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:25 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:35 PM",
+        "location": "NB ELBOW DR AFTER 70 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "ELBOW DR & 70 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.990547,
+          "lng": -114.0831605
+        }
+      },
+      {
+        "time": "03:45 PM",
+        "location": "NB 20 ST AFTER 40 AVE (CTS)",
+        "is_school": false,
+        "clean_address": "20 ST & 40 AVE, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0178801,
+          "lng": -114.1091993
+        }
+      },
+      {
+        "time": "03:54 PM",
+        "location": "WB RICHMOND RD AFTER 33 ST",
+        "is_school": false,
+        "clean_address": "RICHMOND RD & 33 ST, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0243879,
+          "lng": -114.1346999
+        }
+      },
+      {
+        "time": "03:56 PM",
+        "location": "WB RICHMOND RD AFTER 45 ST SW (CTS)",
+        "is_school": false,
+        "clean_address": "RICHMOND RD & 45 ST SW, Calgary, AB",
+        "coordinates": {
+          "lat": 51.0189668,
+          "lng": -114.1528289
+        }
+      },
+      {
+        "time": "04:02 PM",
+        "location": "WB 34 AVE AFTER SIERRA MORENA RD (CTS)",
+        "is_school": false,
+        "clean_address": "34 AVE & SIERRA MORENA RD, Calgary, AB",
+        "coordinates": {
+          "lat": 51.023302,
+          "lng": -114.184403
+        }
+      },
+      {
+        "time": "04:05 PM",
+        "location": "WB ELKTON DR AFTER ELMONT DR",
+        "is_school": false,
+        "clean_address": "ELKTON DR & ELMONT DR, Calgary, AB",
+        "coordinates": {
+          "lat": 51.023324,
+          "lng": -114.194989
+        }
+      }
+    ],
+    "route_name": "R73"
+  },
+  {
+    "file": "R79 SMS.pdf",
+    "stops": [
+      {
+        "time": "07:16 AM",
+        "location": "SB SETON CIR BEFORE SETON GARDENS AT PARK",
+        "is_school": false,
+        "clean_address": "SETON CIR & SETON GARDENS AT PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8668488,
+          "lng": -113.9543183
+        }
+      },
+      {
+        "time": "07:18 AM",
+        "location": "EB 202 AVE AFTER SETONSTONE LNDG SE E ARM",
+        "is_school": false,
+        "clean_address": "202 AVE & SETONSTONE LNDG SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8687623,
+          "lng": -113.9430634
+        }
+      },
+      {
+        "time": "07:28 AM",
+        "location": "EB MAHOGANY DR AFTER MAHOGANY PAR",
+        "is_school": false,
+        "clean_address": "MAHOGANY DR & MAHOGANY PAR, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8872489,
+          "lng": -113.9399149
+        }
+      },
+      {
+        "time": "07:39 AM",
+        "location": "NB COPPERFIELD BLVD AFTER COPPERFIELD GRV (CTS)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERFIELD GRV, Calgary, AB",
+        "coordinates": {
+          "lat": 50.908944,
+          "lng": -113.9391966
+        }
+      },
+      {
+        "time": "07:43 AM",
+        "location": "NB COPPERFIELD BLVD AFTER COPPERSTONE RD (GREEN SPACE)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERSTONE RD (GREEN SPACE), Calgary, AB",
+        "coordinates": {
+          "lat": 50.9129576,
+          "lng": -113.9257313
+        }
+      },
+      {
+        "time": "07:45 AM",
+        "location": "WB COPPERFIELD BLVD AFTER COPPERPOND LINK (CTS)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERPOND LINK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.918316,
+          "lng": -113.926885
+        }
+      },
+      {
+        "time": "08:10 AM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:25 PM",
+        "location": "SOUTH MIDDLE SCHOOL 8710 ANCOURT RD SE",
+        "is_school": true,
+        "clean_address": "8710 ANCOURT RD SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.97531499999999,
+          "lng": -114.054281
+        }
+      },
+      {
+        "time": "03:53 PM",
+        "location": "SB COPPERFIELD BLVD AFTER COPPERSTONE LI (CTS)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERSTONE LI, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9113684,
+          "lng": -113.9350992
+        }
+      },
+      {
+        "time": "03:55 PM",
+        "location": "SB COPPERFIELD BLVD AFTER COPPERSTONE RD (CTS)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERSTONE RD, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9129576,
+          "lng": -113.9257313
+        }
+      },
+      {
+        "time": "03:58 PM",
+        "location": "WB COPPERFIELD BLVD AFTER COPPERFIELD CR - E ARM (CTS)",
+        "is_school": false,
+        "clean_address": "COPPERFIELD BLVD & COPPERFIELD CR -, Calgary, AB",
+        "coordinates": {
+          "lat": 50.9090328,
+          "lng": -113.9393157
+        }
+      },
+      {
+        "time": "04:07 PM",
+        "location": "WB MAHOGANY DR AFTER MAHOGANY PARADE",
+        "is_school": false,
+        "clean_address": "MAHOGANY DR & MAHOGANY PARADE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.89096230000001,
+          "lng": -113.9400168
+        }
+      },
+      {
+        "time": "04:17 PM",
+        "location": "SB SETON CIR BEFORE SETON GARDENS AT PARK",
+        "is_school": false,
+        "clean_address": "SETON CIR & SETON GARDENS AT PARK, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8668488,
+          "lng": -113.9543183
+        }
+      },
+      {
+        "time": "04:21 PM",
+        "location": "EB 202 AVE AFTER SETONSTONE LNDG SE E ARM",
+        "is_school": false,
+        "clean_address": "202 AVE & SETONSTONE LNDG SE, Calgary, AB",
+        "coordinates": {
+          "lat": 50.8687623,
+          "lng": -113.9430634
+        }
+      }
+    ],
+    "route_name": "R79"
+  }
+]

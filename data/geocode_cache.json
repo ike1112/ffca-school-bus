@@ -1,0 +1,946 @@
+{
+  "QUEENSLAND DR & #400 QUEENSLAND PL, Calgary, Alberta": {
+    "lat": 50.9396099,
+    "lng": -114.0258279
+  },
+  "FAIRMOUNT DR & WILLOW PARK DR, Calgary, Alberta": {
+    "lat": 50.9527288,
+    "lng": -114.0601778
+  },
+  "8710 ANCOURT RD SE, Calgary, Alberta": {
+    "lat": 50.9749176,
+    "lng": -114.0535628
+  },
+  "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, Alberta": {
+    "lat": 50.9676573,
+    "lng": -114.0451162
+  },
+  "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, Alberta": {
+    "lat": 50.9750215,
+    "lng": -114.0643609
+  },
+  "ACADIA DR & WILLINGDON BLVD, Calgary, Alberta": {
+    "lat": 50.9518047,
+    "lng": -114.0420093
+  },
+  "LAKE CRIMSON DR & LAKE BONAVISTA DR, Calgary, Alberta": {
+    "lat": 50.9340089,
+    "lng": -114.035403
+  },
+  "QUEENSLAND DR & #600 QUEENSLAND PL, Calgary, Alberta": {
+    "lat": 50.9396099,
+    "lng": -114.0258279
+  },
+  "SOMERSET DR & SOMERSET GATE, Calgary, Alberta": {
+    "lat": 50.8992219,
+    "lng": -114.0763537
+  },
+  "SOMERSET DR & SOMERSET MR -, Calgary, Alberta": {
+    "lat": 50.8969209,
+    "lng": -114.083567
+  },
+  "SOMERCREST ST & SOMERSET DR, Calgary, Alberta": {
+    "lat": 50.9005583,
+    "lng": -114.0887875
+  },
+  "SHAWINIGAN DR & SHAWFIELD DR, Calgary, Alberta": {
+    "lat": 50.9051907,
+    "lng": -114.0801477
+  },
+  "SHANNON AV & SHANNON CM, Calgary, Alberta": {
+    "lat": 50.9096422,
+    "lng": -114.0950156
+  },
+  "SHANNON DR & SHAWNESSY DR, Calgary, Alberta": {
+    "lat": 50.9101529,
+    "lng": -114.0843976
+  },
+  "MILLRISE DR & MILLRISE WY, Calgary, Alberta": {
+    "lat": 50.9176074,
+    "lng": -114.0822517
+  },
+  "EVERGREEN DR & EVERGREEN PZ, Calgary, Alberta": {
+    "lat": 50.9211869,
+    "lng": -114.1021403
+  },
+  "EVERGREEN DR & EVERGREEN ST, Calgary, Alberta": {
+    "lat": 50.9293242,
+    "lng": -114.0949188
+  },
+  "CRANSTON AV & CRANBERRY RD, Calgary, Alberta": {
+    "lat": 50.879542,
+    "lng": -113.9770347
+  },
+  "CRANSTON DR & CRAMOND DR, Calgary, Alberta": {
+    "lat": 50.8924083,
+    "lng": -113.9800481
+  },
+  "CRANARCH RD & CRANSTON AV, Calgary, Alberta": {
+    "lat": 50.8789031,
+    "lng": -113.9747112
+  },
+  "SILVERADO WY & SILVERADO DR, Calgary, Alberta": {
+    "lat": 50.8814875,
+    "lng": -114.0822151
+  },
+  "BRIDLEWOOD DR & BRIDLEWOOD RD, Calgary, Alberta": {
+    "lat": 50.9019607,
+    "lng": -114.099952
+  },
+  "BRIDLEWOOD AV & BRIDLEWOOD CT, Calgary, Alberta": {
+    "lat": 50.8970682,
+    "lng": -114.1043261
+  },
+  "PRESTWICK CIR & PRESTWICK ST, Calgary, Alberta": {
+    "lat": 50.920515,
+    "lng": -113.9608642
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON MR -, Calgary, Alberta": {
+    "lat": 50.9224921,
+    "lng": -113.9551428
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON CM, Calgary, Alberta": {
+    "lat": 50.9224921,
+    "lng": -113.9551428
+  },
+  "NEW BRIGHTON DR & BRIGHTONCREST RISE, Calgary, Alberta": {
+    "lat": 50.9219894,
+    "lng": -113.9464413
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON HE, Calgary, Alberta": {
+    "lat": 50.9224921,
+    "lng": -113.9551428
+  },
+  "EVERRIDGE DR & EVERSYDE ST, Calgary, Alberta": {
+    "lat": 50.9112676,
+    "lng": -114.109811
+  },
+  "MAHOGANY BV & MAHOGANY WY -, Calgary, Alberta": {
+    "lat": 50.9021487,
+    "lng": -113.9262791
+  },
+  "21 ST & RIVER ROCK CIR, Calgary, Alberta": {
+    "lat": 50.9706965,
+    "lng": -114.0067162
+  },
+  "RIVERBEND DR & RIVERBIRCH CR -, Calgary, Alberta": {
+    "lat": 50.9781228,
+    "lng": -114.0185719
+  },
+  "RIVERBEND DR & RIVERSIDE WY, Calgary, Alberta": {
+    "lat": 50.9802747,
+    "lng": -114.0250852
+  },
+  "18 ST & RIVERVIEW CL, Calgary, Alberta": {
+    "lat": 50.9701209,
+    "lng": -114.0161089
+  },
+  "AUBURN BAY BLVD & AUBURN BAY ST, Calgary, Alberta": {
+    "lat": 50.8852134,
+    "lng": -113.9576186
+  },
+  "WALDEN DR & WALDEN SQ, Calgary, Alberta": {
+    "lat": 50.8745935,
+    "lng": -114.0317032
+  },
+  "SUNMILLS DR & SUNVISTA CL, Calgary, Alberta": {
+    "lat": 50.8976191,
+    "lng": -114.0324743
+  },
+  "MIDRIDGE DR & MIDVALLEY DR, Calgary, Alberta": {
+    "lat": 50.9152383,
+    "lng": -114.0472754
+  },
+  "SUNMILLS DR & SUNLAKE RD, Calgary, Alberta": {
+    "lat": 50.8979334,
+    "lng": -114.0377598
+  },
+  "LEGACY VIEW & LEGACY MR, Calgary, Alberta": {
+    "lat": 50.8581384,
+    "lng": -113.9996245
+  },
+  "BELMONT DR & BELMONT CM, Calgary, Alberta": {
+    "lat": 50.8741338,
+    "lng": -114.0640344
+  },
+  "SIERRA MORENA RD & 34 AVE, Calgary, Alberta": {
+    "lat": 51.0234163,
+    "lng": -114.1850023
+  },
+  "ELBOW DR & 70 AVE, Calgary, Alberta": {
+    "lat": 51.0017195,
+    "lng": -114.0800661
+  },
+  "RICHMOND RD & 45 ST SW, Calgary, Alberta": {
+    "lat": 51.0195448,
+    "lng": -114.1526831
+  },
+  "COPPERFIELD BLVD & COPPERFIELD CR -, Calgary, Alberta": {
+    "lat": 50.9100662,
+    "lng": -113.9303355
+  },
+  "QUEENSLAND DR & #400 QUEENSLAND PL, Calgary, AB": {
+    "lat": 50.9359097,
+    "lng": -114.0187669
+  },
+  "DEER RUN BV & DEERCROSS RD NORTH ARM, Calgary, AB": {
+    "lat": 50.92697099999999,
+    "lng": -114.009749
+  },
+  "DEER RUN DR & DEER SIDE RD, Calgary, AB": {
+    "lat": 50.9175716,
+    "lng": -114.005606
+  },
+  "PARKLAND BLVD & 146 AV, Calgary, AB": {
+    "lat": 50.91659629999999,
+    "lng": -114.0244946
+  },
+  "LAKE BONAVISTA DR & LAKE CRIMSON DR, Calgary, AB": {
+    "lat": 50.93340449999999,
+    "lng": -114.038589
+  },
+  "LAKE TWINTREE DR & LAKE TWINTREE CR, Calgary, AB": {
+    "lat": 50.9402126,
+    "lng": -114.0433179
+  },
+  "ACADIA DR & 120 AV, Calgary, AB": {
+    "lat": 50.9450553,
+    "lng": -114.0424127
+  },
+  "FAIRMOUNT DR & WILLOW PARK DR, Calgary, AB": {
+    "lat": 50.9583641,
+    "lng": -114.0590736
+  },
+  "SOUTH HIGH SCHOOL 315 86 AVE SE, Calgary, AB": {
+    "lat": 50.9753538,
+    "lng": -114.0651153
+  },
+  "8710 ANCOURT RD SE, Calgary, AB": {
+    "lat": 50.97531499999999,
+    "lng": -114.054281
+  },
+  "SOUTHEAST ELEMENTARY 9711 ACADEMY DR SE, Calgary, AB": {
+    "lat": 50.96719,
+    "lng": -114.045917
+  },
+  "WILLOWPARK DR & FAIRMOUNT DR, Calgary, AB": {
+    "lat": 50.9583641,
+    "lng": -114.0590736
+  },
+  "ACADIA DR & WILLINGDON BLVD, Calgary, AB": {
+    "lat": 50.9516954,
+    "lng": -114.0414391
+  },
+  "ACADIA DR & 120 AVE, Calgary, AB": {
+    "lat": 50.9450553,
+    "lng": -114.0424127
+  },
+  "LAKE TWINTREE DR & LAKE TWINTREE CR -, Calgary, AB": {
+    "lat": 50.9402126,
+    "lng": -114.0433179
+  },
+  "LAKE CRIMSON DR & LAKE BONAVISTA DR, Calgary, AB": {
+    "lat": 50.93340449999999,
+    "lng": -114.038589
+  },
+  "PARKLAND BLVD & 146 AVE, Calgary, AB": {
+    "lat": 50.91659629999999,
+    "lng": -114.0244946
+  },
+  "DEER RUN BLVD SE & DEERWOOD RD SE, Calgary, AB": {
+    "lat": 50.9282997,
+    "lng": -114.0106599
+  },
+  "QUEENSLAND DR & #600 QUEENSLAND PL, Calgary, AB": {
+    "lat": 50.94006659999999,
+    "lng": -114.0242897
+  },
+  "SOMERSET DR & SOMERSET GATE, Calgary, AB": {
+    "lat": 50.8991796,
+    "lng": -114.0770328
+  },
+  "SOMERSET DR & SOMERSET MR -, Calgary, AB": {
+    "lat": 50.8998309,
+    "lng": -114.0899105
+  },
+  "SOMERCREST ST & SOMERSET DR, Calgary, AB": {
+    "lat": 50.9004104,
+    "lng": -114.0892635
+  },
+  "SHAWINIGAN DR & SHAWFIELD DR, Calgary, AB": {
+    "lat": 50.9052237,
+    "lng": -114.0809491
+  },
+  "SHANNON AV & SHANNON CM, Calgary, AB": {
+    "lat": 50.9095679,
+    "lng": -114.0953972
+  },
+  "SHANNON DR & SHAWNESSY DR, Calgary, AB": {
+    "lat": 50.9115468,
+    "lng": -114.0818251
+  },
+  "MILLRISE DR & MILLRISE WY, Calgary, AB": {
+    "lat": 50.9175592,
+    "lng": -114.0817283
+  },
+  "MILLVIEW RD & MILLVIEW PK SW, Calgary, AB": {
+    "lat": 50.9191089,
+    "lng": -114.0977291
+  },
+  "EVERGREEN DR & EVERGREEN PZ, Calgary, AB": {
+    "lat": 50.926007,
+    "lng": -114.094835
+  },
+  "EVERGREEN DR & EVERGREEN GRV, Calgary, AB": {
+    "lat": 50.9260845,
+    "lng": -114.1002033
+  },
+  "EVERGREEN DR & EVERGREEN CL SW, Calgary, AB": {
+    "lat": 50.9279322,
+    "lng": -114.0960646
+  },
+  "JAMES MCKEVITT RD & MILLRISE WAY SW CTS, Calgary, AB": {
+    "lat": 50.92141830000001,
+    "lng": -114.0811354
+  },
+  "JAMES MCKEVITT RD & SHAWNEE ST, Calgary, AB": {
+    "lat": 50.92141830000001,
+    "lng": -114.0811354
+  },
+  "EVERGREEN DR & EVERGREEN ST, Calgary, AB": {
+    "lat": 50.926007,
+    "lng": -114.094835
+  },
+  "EVERGREEN DR & EVERGREEN HILL, Calgary, AB": {
+    "lat": 50.92733279999999,
+    "lng": -114.1008477
+  },
+  "EVERGREEN DR & EVERGREEN ROW, Calgary, AB": {
+    "lat": 50.920876,
+    "lng": -114.1035299
+  },
+  "MILLVIEW RD & MILLVIEW PARK, Calgary, AB": {
+    "lat": 50.9191089,
+    "lng": -114.0977291
+  },
+  "MILLRISE DR & MILLRISE WAY, Calgary, AB": {
+    "lat": 50.9175592,
+    "lng": -114.0817283
+  },
+  "CRANSTON GATE & CRANARCH LANDING (GR SPACE), Calgary, AB": {
+    "lat": 50.8728239,
+    "lng": -113.9709623
+  },
+  "CRANSTON AV & CRANBERRY RD, Calgary, AB": {
+    "lat": 50.8790871,
+    "lng": -113.9759573
+  },
+  "CRANSTON DR & CRANSTON WAY, Calgary, AB": {
+    "lat": 50.8860699,
+    "lng": -113.98813
+  },
+  "CRANSTON DR & CRAMOND DR, Calgary, AB": {
+    "lat": 50.89228379999999,
+    "lng": -113.9796033
+  },
+  "MCKENZIE LAKE BLVD & MCKENZIE DR, Calgary, AB": {
+    "lat": 50.902166,
+    "lng": -113.990945
+  },
+  "MCKENZIE LAKE BLVD & MCKINLEY WY, Calgary, AB": {
+    "lat": 50.9059045,
+    "lng": -113.9889861
+  },
+  "MCKENZIE LAKE BLVD & MACKENZIE LAKE GATE, Calgary, AB": {
+    "lat": 50.9080182,
+    "lng": -113.9869235
+  },
+  "MT MCKENZIE DR & MT LORETTE CL, Calgary, AB": {
+    "lat": 50.920172,
+    "lng": -113.981595
+  },
+  "MT MCKENZIE DR & MT APEX GREEN, Calgary, AB": {
+    "lat": 50.9249386,
+    "lng": -113.9805164
+  },
+  "DOUGLASDALE BV & DOUGLAS RIDGE GREEN, Calgary, AB": {
+    "lat": 50.936766,
+    "lng": -113.981514
+  },
+  "DOUGLASDALE BLVD & DOUGLAS WOODS HL (CTS #7454), Calgary, AB": {
+    "lat": 50.9430741,
+    "lng": -114.0031474
+  },
+  "DOUGLASDALE BLVD & DOUGLAS WOODS WY, Calgary, AB": {
+    "lat": 50.94227799999999,
+    "lng": -114.000109
+  },
+  "DOUGLASDALE BLVD & DOUGLASBANK GDN, Calgary, AB": {
+    "lat": 50.9445513,
+    "lng": -114.0048844
+  },
+  "DOUGLASDALE BV & DOUGLAS VIEW PARK, Calgary, AB": {
+    "lat": 50.9345134,
+    "lng": -113.9824699
+  },
+  "MT MCKENZIE DR & MT BREWSTER CIR, Calgary, AB": {
+    "lat": 50.920172,
+    "lng": -113.981595
+  },
+  "MCKENZIE LAKE BLVD & MOUNTAIN PARK CIR, Calgary, AB": {
+    "lat": 50.913484,
+    "lng": -113.9867039
+  },
+  "MCKENZIE LAKE BV & MT SPARROWHAWK LANDING, Calgary, AB": {
+    "lat": 50.9059045,
+    "lng": -113.9889861
+  },
+  "MCKENZIE LAKE BLVD & MOUNTAIN PARK DR, Calgary, AB": {
+    "lat": 50.902218,
+    "lng": -113.991176
+  },
+  "CRANSTON DR & CRANFIELD PARK, Calgary, AB": {
+    "lat": 50.89228379999999,
+    "lng": -113.9796033
+  },
+  "CRANSTON DR EAST ARM & CRANSTON WAY, Calgary, AB": {
+    "lat": 50.888513,
+    "lng": -113.97554
+  },
+  "CRANARCH RD & CRANSTON AV, Calgary, AB": {
+    "lat": 50.8790871,
+    "lng": -113.9759573
+  },
+  "CRANSTON GATE & CRANARCH CM, Calgary, AB": {
+    "lat": 50.8714986,
+    "lng": -113.9715092
+  },
+  "SILVERADO BLVD & SILVERADO PONDS WY, Calgary, AB": {
+    "lat": 50.8866919,
+    "lng": -114.073434
+  },
+  "SILVERADO SKIES DR & SILVERADO SKIES LINK, Calgary, AB": {
+    "lat": 50.88793399999999,
+    "lng": -114.079339
+  },
+  "SILVERADO RIDGE LINK & SILVERADO SKIES DR, Calgary, AB": {
+    "lat": 50.8886455,
+    "lng": -114.086266
+  },
+  "SILVERADO BLVD & SILVER CREST LANDING, Calgary, AB": {
+    "lat": 51.1028173,
+    "lng": -114.1941307
+  },
+  "SILVERADO WY & SILVERADO PLAINS CIR, Calgary, AB": {
+    "lat": 50.8814755,
+    "lng": -114.0838684
+  },
+  "SILVERADO WY & SILVERADO DR, Calgary, AB": {
+    "lat": 50.8812514,
+    "lng": -114.0730051
+  },
+  "BRIDLEWOOD DR & BRIDLEWOOD RD, Calgary, AB": {
+    "lat": 50.9024183,
+    "lng": -114.1000085
+  },
+  "BRIDLEWOOD AV & BRIDLEWOOD CT, Calgary, AB": {
+    "lat": 50.89736509999999,
+    "lng": -114.0993931
+  },
+  "24 ST & BRIDLECREST WY, Calgary, AB": {
+    "lat": 50.9015095,
+    "lng": -114.1171526
+  },
+  "MCKENZIE TOWNE DR & PROMENADE WY, Calgary, AB": {
+    "lat": 50.910644,
+    "lng": -113.956487
+  },
+  "MCKENZIE TOWNE DR & ELGIN ESTATES HILL, Calgary, AB": {
+    "lat": 50.9067085,
+    "lng": -113.9634668
+  },
+  "MCKENZIE TOWN DR & ELGIN PARK RD -, Calgary, AB": {
+    "lat": 50.908355,
+    "lng": -113.966982
+  },
+  "PRESTWICK CIR & PRESTWICK ST, Calgary, AB": {
+    "lat": 50.9266157,
+    "lng": -113.9667934
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON MR -, Calgary, AB": {
+    "lat": 50.91630499999999,
+    "lng": -113.953247
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON CM, Calgary, AB": {
+    "lat": 50.9164064,
+    "lng": -113.9454707
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON PARK, Calgary, AB": {
+    "lat": 50.9173881,
+    "lng": -113.9372733
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON GRV, Calgary, AB": {
+    "lat": 50.91941629999999,
+    "lng": -113.9357777
+  },
+  "NEW BRIGHTON DR & BRIGHTONCREST PT, Calgary, AB": {
+    "lat": 50.9233071,
+    "lng": -113.9383076
+  },
+  "NEW BRIGHTON DR & BRIGHTONCREST RISE, Calgary, AB": {
+    "lat": 50.9217611,
+    "lng": -113.9465941
+  },
+  "NEW BRIGHTON DR & NEW BRIGHTON HE, Calgary, AB": {
+    "lat": 50.9213906,
+    "lng": -113.9461335
+  },
+  "EVERSTONE DR & FISH CREEK BLVD (EVERGREEN SCHOOL), Calgary, AB": {
+    "lat": 50.9169122,
+    "lng": -114.1065022
+  },
+  "EVERRIDGE DR & EVERSYDE ST, Calgary, AB": {
+    "lat": 50.91119450000001,
+    "lng": -114.1089415
+  },
+  "EVERRIDGE DR & EVERMEADOW GATE, Calgary, AB": {
+    "lat": 50.9110527,
+    "lng": -114.1215823
+  },
+  "EVERRIDGE DR & EVERMEADOW AVE, Calgary, AB": {
+    "lat": 50.9139806,
+    "lng": -114.1235331
+  },
+  "EVERRIDGE DR & EVERHOLLOW RISE, Calgary, AB": {
+    "lat": 50.91748579999999,
+    "lng": -114.1240254
+  },
+  "EVERCREEK BLUFFS CR (W ARM) & EVERCREEK BLUFFS, Calgary, AB": {
+    "lat": 50.9222997,
+    "lng": -114.121979
+  },
+  "FISH CREEK BV & EVERBROOK DR, Calgary, AB": {
+    "lat": 50.9213848,
+    "lng": -114.1152033
+  },
+  "FISH CREEK BLVD & EVERBROOK DR, Calgary, AB": {
+    "lat": 50.9213848,
+    "lng": -114.1152033
+  },
+  "MASTERS AVE & MARINE DR, Calgary, AB": {
+    "lat": 50.895039,
+    "lng": -113.929212
+  },
+  "MASTERS RD & MAGNOLIA TERR, Calgary, AB": {
+    "lat": 50.8922985,
+    "lng": -113.9130324
+  },
+  "MAHOGANY BLVD & MASTERS CR -, Calgary, AB": {
+    "lat": 50.896605,
+    "lng": -113.9119949
+  },
+  "MAHOGANY BLVD & MARQUIS CM, Calgary, AB": {
+    "lat": 50.9023629,
+    "lng": -113.9220407
+  },
+  "MAHOGANY BV & MAHOGANY WY -, Calgary, AB": {
+    "lat": 50.9023957,
+    "lng": -113.9283957
+  },
+  "MAHOGANY BLVD & MAHOGANY HTS, Calgary, AB": {
+    "lat": 50.90250529999999,
+    "lng": -113.9329046
+  },
+  "21 ST & RIVER ROCK CRES WEST ARM, Calgary, AB": {
+    "lat": 50.96719040000001,
+    "lng": -114.0093698
+  },
+  "21 ST & RIVER ROCK CIR, Calgary, AB": {
+    "lat": 50.9705021,
+    "lng": -114.0073595
+  },
+  "RIVERBEND DR & RIVERBIRCH CR -, Calgary, AB": {
+    "lat": 50.9765692,
+    "lng": -114.0187931
+  },
+  "RIVERBEND DR & RIVERSIDE WY, Calgary, AB": {
+    "lat": 50.9806192,
+    "lng": -114.0244882
+  },
+  "RIVERVALLEY DR & RIVERVIEW PARK, Calgary, AB": {
+    "lat": 50.9733058,
+    "lng": -114.0205387
+  },
+  "18 ST & RIVERVIEW CL, Calgary, AB": {
+    "lat": 50.9701472,
+    "lng": -114.015258
+  },
+  "QUARRY PARK BLVD - & QUARRY WY, Calgary, AB": {
+    "lat": 50.9636984,
+    "lng": -114.0160717
+  },
+  "DOUGLAS GLEN BV & 300 DOUGLAS GLEN CL, Calgary, AB": {
+    "lat": 50.9548525,
+    "lng": -114.0106285
+  },
+  "DOUGLAS GLEN BLVD & DOUGLAS GLEN PL, Calgary, AB": {
+    "lat": 50.950969,
+    "lng": -114.0084239
+  },
+  "DOUGLAS GLEN GATE & DOUGLAS GLEN BLVD, Calgary, AB": {
+    "lat": 50.954563,
+    "lng": -114.0036832
+  },
+  "SEE STUDENTS FROM/TO SMS, Calgary, AB": {
+    "lat": 51.04473309999999,
+    "lng": -114.0718831
+  },
+  "DOUGLAS GLEN BLVD & DOUGLAS GLEN GATE, Calgary, AB": {
+    "lat": 50.954563,
+    "lng": -114.0036832
+  },
+  "DOUGLAS GLEN BLVD & DOUGLASGLEN PL, Calgary, AB": {
+    "lat": 50.950969,
+    "lng": -114.0084239
+  },
+  "DOUGLAS GLEN BLVD & 200 DOUGLAS GLEN HE, Calgary, AB": {
+    "lat": 50.95486690000001,
+    "lng": -114.0033652
+  },
+  "AUBURN SPRINGS BLVD & AUBURN BAY AV, Calgary, AB": {
+    "lat": 50.891323,
+    "lng": -113.9470837
+  },
+  "AUBURN BAY BLVD & AUBURN BAY ST, Calgary, AB": {
+    "lat": 50.886663,
+    "lng": -113.9508779
+  },
+  "AUBURN BAY BLVD & AUBURN BAY GATE, Calgary, AB": {
+    "lat": 50.884932,
+    "lng": -113.958606
+  },
+  "AUBURN BAY BLVD & AUBURN SOUND VIEW, Calgary, AB": {
+    "lat": 50.8847837,
+    "lng": -113.9630054
+  },
+  "AUBURN BAY BLVD & AUTUMN GATE, Calgary, AB": {
+    "lat": 50.89687319999999,
+    "lng": -113.9653167
+  },
+  "AUBURN BAY DR & AUBURN GLEN HTS, Calgary, AB": {
+    "lat": 50.895697,
+    "lng": -113.9550555
+  },
+  "AUBURN BAY DR & AUBURN GLEN CL, Calgary, AB": {
+    "lat": 50.8987527,
+    "lng": -113.9508418
+  },
+  "OLD BANFF COACH RD & PATTERSON BLVD, Calgary, AB": {
+    "lat": 51.0600612,
+    "lng": -114.1798679
+  },
+  "COUGAR RIDGE DR & COUGAR PLATEAU CIR, Calgary, AB": {
+    "lat": 51.0717228,
+    "lng": -114.2068006
+  },
+  "COUGAR RIDGE DR & COUGARSTONE GATE, Calgary, AB": {
+    "lat": 51.0725642,
+    "lng": -114.219473
+  },
+  "85 ST & 9 AVE, Calgary, AB": {
+    "lat": 51.0596215,
+    "lng": -114.2110753
+  },
+  "85 ST & ASPENSHIRE DR, Calgary, AB": {
+    "lat": 51.04886699999999,
+    "lng": -114.2110623
+  },
+  "ASPEN SUMMIT DR & ASPEN SUMMIT BLVD, Calgary, AB": {
+    "lat": 51.04328049999999,
+    "lng": -114.2050986
+  },
+  "85 ST & STRATHLEA AV, Calgary, AB": {
+    "lat": 51.0488532,
+    "lng": -114.2108712
+  },
+  "COUGAR RIDGE DR & COUGARSTONE GT, Calgary, AB": {
+    "lat": 51.071426,
+    "lng": -114.2105587
+  },
+  "COUGAR RIDGE DR & COUGAR PLATEAU WAY, Calgary, AB": {
+    "lat": 51.0717228,
+    "lng": -114.2068006
+  },
+  "WALDEN DR & WALDEN SQ, Calgary, AB": {
+    "lat": 50.8744331,
+    "lng": -114.0312749
+  },
+  "CHAPARRAL DR & CHAPALA GATE, Calgary, AB": {
+    "lat": 50.87975059999999,
+    "lng": -114.0374846
+  },
+  "CHAPARRAL DR & CHAPARRAL CI CTS, Calgary, AB": {
+    "lat": 50.88760749999999,
+    "lng": -114.0430459
+  },
+  "CHAPPARAL DR & CHAPPARAL WY SE, Calgary, AB": {
+    "lat": 50.8866162,
+    "lng": -114.0318846
+  },
+  "CHAPALA WY & CHAPMAN LI, Calgary, AB": {
+    "lat": 50.8806913,
+    "lng": -114.0259335
+  },
+  "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GRV, Calgary, AB": {
+    "lat": 50.8827647,
+    "lng": -114.0149551
+  },
+  "CHAPARRAL VALLEY DR & CHAPARRAL VALLEY GDNS, Calgary, AB": {
+    "lat": 50.8800105,
+    "lng": -114.0136322
+  },
+  "SUNMILLS DR & SUNVISTA CL, Calgary, AB": {
+    "lat": 50.8978174,
+    "lng": -114.032954
+  },
+  "SUNMILLS DR & SUNSET WAY, Calgary, AB": {
+    "lat": 50.89828410000001,
+    "lng": -114.036951
+  },
+  "MIDRIDGE DR & MIDVALLEY DR, Calgary, AB": {
+    "lat": 50.9153796,
+    "lng": -114.0476907
+  },
+  "MIDRIDGE DR & MIDGLEN WAY, Calgary, AB": {
+    "lat": 50.918704,
+    "lng": -114.0526042
+  },
+  "MIDRIDGE DR & MIDRIDGE CRES, Calgary, AB": {
+    "lat": 50.91881069999999,
+    "lng": -114.0558771
+  },
+  "MIDLAKE BLVD & MIDRIDGE DR, Calgary, AB": {
+    "lat": 50.91491970000001,
+    "lng": -114.0616921
+  },
+  "SUNMILLS DR & SUNLAKE RD, Calgary, AB": {
+    "lat": 50.897865,
+    "lng": -114.0384944
+  },
+  "CHAPALA WAY & CHAPMAN LINK, Calgary, AB": {
+    "lat": 50.8808126,
+    "lng": -114.0272069
+  },
+  "CHAPARRAL DR & CHAPARRAL WAY, Calgary, AB": {
+    "lat": 50.8866162,
+    "lng": -114.0318846
+  },
+  "CHAPARRAL DRIVE & CHAPALINA WAY, Calgary, AB": {
+    "lat": 50.8869445,
+    "lng": -114.0458559
+  },
+  "CHAPARRAL DR & CHAPALINA TERR, Calgary, AB": {
+    "lat": 50.87975059999999,
+    "lng": -114.0374846
+  },
+  "WALGROVE TERR & WALGROVE BLVD, Calgary, AB": {
+    "lat": 50.8638104,
+    "lng": -114.013239
+  },
+  "LEGACY VIEW & LEGACY MR, Calgary, AB": {
+    "lat": 50.857996,
+    "lng": -114.0094502
+  },
+  "LEGACY CIRCLE & & LEGACY HEIGHTS, Calgary, AB": {
+    "lat": 50.8555372,
+    "lng": -114.0153975
+  },
+  "LEGACY VILLAGE WY & LEGACY ROW (GR SPACE), Calgary, AB": {
+    "lat": 50.8573827,
+    "lng": -114.0200453
+  },
+  "SHERIFF KING ST SW & 210 AVE SW (POND), Calgary, AB": {
+    "lat": 50.86306090000001,
+    "lng": -114.0708434
+  },
+  "CREEKSTONE DR & CREEKSTONE HEATH SW, Calgary, AB": {
+    "lat": 50.8610078,
+    "lng": -114.0648786
+  },
+  "BELMONT DR & BELMONT CRES -, Calgary, AB": {
+    "lat": 50.8679291,
+    "lng": -114.0645408
+  },
+  "YORKVILLE AVE & YORKVILLE GREEN, Calgary, AB": {
+    "lat": 50.8751991,
+    "lng": -114.0767506
+  },
+  "YORKVILLE AVE & YORKVILLE LINK SW, Calgary, AB": {
+    "lat": 50.8752077,
+    "lng": -114.0757573
+  },
+  "BELMONT DR & BELMONT CM, Calgary, AB": {
+    "lat": 50.8687634,
+    "lng": -114.0676027
+  },
+  "LEGACY VILLAGE WY & LEGACY BLVD, Calgary, AB": {
+    "lat": 50.8571946,
+    "lng": -114.021385
+  },
+  "LEGACY CIR & LEGACY HTS, Calgary, AB": {
+    "lat": 50.8555372,
+    "lng": -114.0153975
+  },
+  "LEGACY VIEW & LEGACY WOODS CIR, Calgary, AB": {
+    "lat": 50.8572259,
+    "lng": -114.0098499
+  },
+  "WALGROVE BLVD & WALGROVE TERR, Calgary, AB": {
+    "lat": 50.8638104,
+    "lng": -114.013239
+  },
+  "ELKTON DR & ELMONT DR (GR SPACE), Calgary, AB": {
+    "lat": 51.023324,
+    "lng": -114.194989
+  },
+  "SIERRA MORENA RD & 34 AVE, Calgary, AB": {
+    "lat": 51.023302,
+    "lng": -114.184403
+  },
+  "RICHMOND RD & 44 ST (SIDE STREET CTS), Calgary, AB": {
+    "lat": 51.0191647,
+    "lng": -114.1517308
+  },
+  "RICHMOND RD & 32 ST, Calgary, AB": {
+    "lat": 51.024549,
+    "lng": -114.134137
+  },
+  "20 ST & 38 AV, Calgary, AB": {
+    "lat": 51.0196702,
+    "lng": -114.109235
+  },
+  "ELBOW DR & 70 AVE, Calgary, AB": {
+    "lat": 50.990547,
+    "lng": -114.0831605
+  },
+  "20 ST & 40 AVE, Calgary, AB": {
+    "lat": 51.0178801,
+    "lng": -114.1091993
+  },
+  "RICHMOND RD & 33 ST, Calgary, AB": {
+    "lat": 51.0243879,
+    "lng": -114.1346999
+  },
+  "RICHMOND RD & 45 ST SW, Calgary, AB": {
+    "lat": 51.0189668,
+    "lng": -114.1528289
+  },
+  "34 AVE & SIERRA MORENA RD, Calgary, AB": {
+    "lat": 51.023302,
+    "lng": -114.184403
+  },
+  "ELKTON DR & ELMONT DR, Calgary, AB": {
+    "lat": 51.023324,
+    "lng": -114.194989
+  },
+  "SETON CIR & SETON GARDENS AT PARK, Calgary, AB": {
+    "lat": 50.8668488,
+    "lng": -113.9543183
+  },
+  "202 AVE & SETONSTONE LNDG SE, Calgary, AB": {
+    "lat": 50.8687623,
+    "lng": -113.9430634
+  },
+  "MAHOGANY DR & MAHOGANY PAR, Calgary, AB": {
+    "lat": 50.8872489,
+    "lng": -113.9399149
+  },
+  "COPPERFIELD BLVD & COPPERFIELD GRV, Calgary, AB": {
+    "lat": 50.908944,
+    "lng": -113.9391966
+  },
+  "COPPERFIELD BLVD & COPPERSTONE RD (GREEN SPACE), Calgary, AB": {
+    "lat": 50.9129576,
+    "lng": -113.9257313
+  },
+  "COPPERFIELD BLVD & COPPERPOND LINK, Calgary, AB": {
+    "lat": 50.918316,
+    "lng": -113.926885
+  },
+  "COPPERFIELD BLVD & COPPERSTONE LI, Calgary, AB": {
+    "lat": 50.9113684,
+    "lng": -113.9350992
+  },
+  "COPPERFIELD BLVD & COPPERSTONE RD, Calgary, AB": {
+    "lat": 50.9129576,
+    "lng": -113.9257313
+  },
+  "COPPERFIELD BLVD & COPPERFIELD CR -, Calgary, AB": {
+    "lat": 50.9090328,
+    "lng": -113.9393157
+  },
+  "MAHOGANY DR & MAHOGANY PARADE, Calgary, AB": {
+    "lat": 50.89096230000001,
+    "lng": -113.9400168
+  },
+  "90 AVE & 16 ST, Calgary, AB": {
+    "lat": 50.97219510000001,
+    "lng": -114.1004389
+  },
+  "PALLISER DR & 22 ST SW, Calgary, AB": {
+    "lat": 50.9691987,
+    "lng": -114.1132592
+  },
+  "PALLISER DR & PUMPHILL GATE, Calgary, AB": {
+    "lat": 50.9632917,
+    "lng": -114.1022229
+  },
+  "24 ST & OAKFIELD DR, Calgary, AB": {
+    "lat": 50.95409979999999,
+    "lng": -114.1178838
+  },
+  "WOODBINE BV & WOODMARK CRES, Calgary, AB": {
+    "lat": 50.9430884,
+    "lng": -114.1258923
+  },
+  "WOODBINE BLVD & WOODGLEN WY, Calgary, AB": {
+    "lat": 50.9468693,
+    "lng": -114.129662
+  },
+  "WOODBINE BLVD & WOODVALLEY DR, Calgary, AB": {
+    "lat": 50.94147659999999,
+    "lng": -114.133245
+  },
+  "WOODPARK BV & WOODACRES DR, Calgary, AB": {
+    "lat": 50.93612599999999,
+    "lng": -114.1216826
+  },
+  "WOODPARK BLVD & 22 ST, Calgary, AB": {
+    "lat": 50.9357623,
+    "lng": -114.1140051
+  },
+  "WOODPARK BLVD & WOODVIEW DR, Calgary, AB": {
+    "lat": 50.9414673,
+    "lng": -114.1088571
+  },
+  "ELBOW DR & CANTERBURY DR, Calgary, AB": {
+    "lat": 50.9478713,
+    "lng": -114.0846275
+  },
+  "CANTERBURY DR & CANYON MEADOWS DR, Calgary, AB": {
+    "lat": 50.9369051,
+    "lng": -114.0808174
+  },
+  "CANTERBURY DR & CANTRELL DR, Calgary, AB": {
+    "lat": 50.9428109,
+    "lng": -114.0756307
+  },
+  "ELBOW DR & SYLVESTER CRES, Calgary, AB": {
+    "lat": 50.95898099999999,
+    "lng": -114.084837
+  },
+  "ELBOW DR & 89 AV, Calgary, AB": {
+    "lat": 50.9735557,
+    "lng": -114.0845926
+  }
+}
