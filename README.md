@@ -4,7 +4,7 @@ A full-stack application that transforms static PDF bus schedules into an intera
 
 ![alt text](image.png)
 ## 🚀 The Problem
-Bus schedules are distributed as dense, 50-page PDF files. Finding the nearest stop requires scrolling through pages, guessing locations, and manually checking distances on a separate map application.
+Bus schedules are distributed as PDF files. Finding the nearest stop requires scrolling through pages, guessing locations, and manually checking distances on a separate map application.
 
 ## 💡 The Solution
 FFCA Bus Connect automates this process. It parses the raw schedule data, geocodes every stop, and provides a modern web interface where users can:
