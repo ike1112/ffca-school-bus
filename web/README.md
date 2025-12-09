@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# FFCA Bus Connect 🚌
 
-## Getting Started
+A full-stack application that transforms static PDF bus schedules into an interactive, location-aware map for FFCA South Middle School students and parents.
 
-First, run the development server:
+![Project Search Demo](https://placehold.co/600x400?text=App+Screenshot+Placeholder)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 The Problem
+Bus schedules are distributed as dense, 50-page PDF files. Finding the nearest stop requires scrolling through pages, guessing locations, and manually checking distances on a separate map application.
+
+## 💡 The Solution
+FFCA Bus Connect automates this process. It parses the raw schedule data, geocodes every stop, and provides a modern web interface where users can:
+1.  **View all routes** on an interactive map.
+2.  **Search** for their home address.
+3.  **Instantly find** the closest bus stop, sorted by walking distance.
+4.  **Visualize** the path with auto-zooming and highlighting logic.
+
+## 🛠️ Tech Stack
+
+### Frontend
+*   **Next.js 16** (App Router): React framework for performance and server-side capabilities.
+*   **React-Leaflet**: Open-source interactive maps.
+*   **Tailwind CSS**: Modern, responsive styling.
+
+### Backend & Data Engineering
+*   **Python**: Custom ETL (Extract, Transform, Load) pipeline.
+    *   `pypdf`: Extracts text from raw PDF schedules.
+    *   `re` & `json`: Standard libraries used to clean and normalize inconsistent address data.
+*   **Google Maps API**: 
+    *   **Geocoding**: Converts text addresses into high-precision Latitude/Longitude coordinates.
+    *   **Proxy API**: A secure Next.js Server Route (`/api/geocode`) protects the API key while serving client requests.
+
+## 🏗️ Architecture
+
+```mermaid
+graph LR
+A[PDF Schedules] -- Python Script --> B(JSON Data)
+B -- Geocoding Script --> C(Google Maps API)
+C --> D[Enriched JSON]
+D --> E[Next.js App]
+E -- User Search --> F[Server Proxy]
+F -- Secure Request --> C
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Installation & Setup
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Prerequisites
+*   Node.js 18+
+*   Python 3.9+
+*   Google Maps API Key (Geocoding API enabled)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. Data Pipeline (Python)
+Extract and prepare the bus stop data.
+```bash
+# parse the pdf to json
+python scripts/parse_routes.py
 
-## Learn More
+# geocode the addresses (requires API KEY)
+export GOOGLE_MAPS_API_KEY="your_key_here"
+python scripts/geocode_stops.py
 
-To learn more about Next.js, take a look at the following resources:
+# deploy data to frontend
+python scripts/deploy_data.py
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 2. Web Application (Next.js)
+```bash
+cd web
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Install dependencies
+npm install
 
-## Deploy on Vercel
+# Configure Environment
+# Create a .env.local file with your API key
+echo "GOOGLE_MAPS_API_KEY=your_key_here" > .env.local
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Run Development Server
+npm run dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000) to view the app.
+
+## 🌟 Key Features
+*   **Route Filtering**: Toggle between All Routes or specific ones (e.g., "Route 1").
+*   **Smart Search**: Backend proxy enables fuzzy search for tricky suburban addresses.
+*   **Proximity Sorting**: Uses the Haversine formula to calculate real-time distances.
+*   **User-Centric UX**: The map automatically focuses on the user's location and the single nearest stop for clarity.
+
+## 📄 License
+MIT
